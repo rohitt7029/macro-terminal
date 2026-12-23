@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="icon" type="image/png" href="brand/logo-128.png">
+<title>TradeO&#39;Clock Macro Terminal</title>
+<meta name="description" content="Policy rates, inflation, jobs, central bank guidance, COT positioning and currency strength for eight major currencies and gold. Updated every morning. For education only.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#111111;--panel-2:#161616;--hover:#1B1B1B;--line:#212121;--line-2:#2C2C2C;
+ --ink:#F4F4F4;--ink-2:#A1A1A1;--ink-3:#6A6A6A;--green:#3FCF8E;--red:#F0616D;--amber:#E8B04B;
+ --sans:"Geist",Inter,system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+body{overflow-x:clip}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #DADADA;outline-offset:2px;border-radius:6px}
+.mono{font-family:var(--mono);font-feature-settings:"tnum"}
+.cd{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.up{color:var(--green)}.dn{color:var(--red)}.fl{color:var(--ink-2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.shell{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+</style>
+</head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="shell">
+<style>
+.side{position:sticky;top:0;height:100vh;background:var(--bg);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:16px 12px;gap:4px}
+.logo{display:flex;align-items:center;gap:8px;padding:4px 8px 14px;font-weight:600;font-size:15px;line-height:1.25}.logo img{flex:none;width:30px;height:30px;object-fit:contain}
+.logo{display:flex;align-items:center;gap:12px;padding:6px 8px 18px;margin-bottom:8px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;cursor:pointer}
+.logo .mk{flex:none;display:grid;place-items:center;transition:transform .25s var(--ease)}
+.logo .mk img{width:34px;height:34px;object-fit:contain}
+.logo .tx{display:flex;flex-direction:column;gap:6px}
+.logo .wm{display:block;font-family:"Space Grotesk",var(--sans);font-size:18px;font-weight:700;line-height:1.1;letter-spacing:-.3px;color:var(--ink);white-space:nowrap;opacity:.95;transition:opacity .25s}
+.logo small{display:flex;align-items:center;gap:7px;font-family:var(--mono);font-weight:500;font-size:11px;line-height:1;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.logo small::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(63,207,142,.15);animation:lgPulse 2.6s ease-in-out infinite}
+@keyframes lgPulse{50%{box-shadow:0 0 0 5px rgba(63,207,142,0)}}
+.logo:hover .mk{transform:translateY(-1px)}.logo:hover .wm{opacity:1}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--ink);color:#000;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:600}
+.ws{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid var(--line-2);border-radius:10px;background:var(--panel);margin-bottom:14px}
+.ws span{display:flex;align-items:center;gap:8px;font-size:13px}
+.ws span::before{content:"";width:18px;height:18px;border-radius:5px;background:var(--green)}
+.ws svg{width:14px;height:14px;stroke:var(--ink-3);fill:none;stroke-width:2}
+.grp{color:var(--ink-3);font-size:11px;padding:6px 10px}
+.nav{display:flex;flex-direction:column;gap:1px}
+.nav button{display:flex;align-items:center;gap:10px;width:100%;min-height:36px;padding:0 10px;border:0;background:none;border-radius:8px;color:var(--ink-2);cursor:pointer;text-align:left;font-size:13px}
+.nav button svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7}
+.nav button:hover{background:var(--hover);color:var(--ink)}
+.nav button[aria-current="page"]{background:var(--panel-2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2)}
+.news{margin-top:auto;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--panel);font-size:12px}
+.news .k{color:var(--ink-3);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.news b{display:block;font-weight:500;margin:4px 0 2px}
+.news p{color:var(--ink-3)}
+.foot{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;display:flex;flex-direction:column;gap:2px}
+.foot a{display:flex;align-items:center;gap:10px;min-height:32px;padding:0 10px;color:var(--ink-2);font-size:13px;text-decoration:none;border-radius:8px}
+.user{display:flex;align-items:center;gap:10px;padding:10px 8px 0}
+.user i{width:28px;height:28px;border-radius:50%;background:#2A2A2A;display:grid;place-items:center;font-style:normal;font-size:12px}
+.user b{display:block;font-weight:500;font-size:13px}.user small{color:var(--ink-3);font-size:11px}
+</style>
+<aside class="side" id="side" aria-label="Main navigation">
+  <a class="logo" href="#dash" data-go="dash" aria-label="TradeO'Clock Macro Terminal, go to dashboard"><span class="mk"><img src="brand/logo-128.png" alt="" width="34" height="34"></span><span class="tx"><b class="wm">Trade O' Clock</b><small>Macro Terminal</small></span></a>
+  <div class="ws"><span>Trade O' Clock</span><svg viewBox="0 0 24 24"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg></div>
+  <div class="grp">Platform</div>
+  <nav class="nav" id="nav">
+    <button data-v="dash" aria-current="page"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</button>
+    <button data-v="new"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg>What's new</button>
+    <button data-v="cmp"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 8-9"/><path d="M3 21h18"/></svg>Compare</button>
+    <button data-v="cty"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Countries</button>
+    <button data-v="gd"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>Forward guidance</button>
+    <button data-v="cot"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Big players (COT)</button>
+    <button data-v="drv"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>Market drivers</button>
+    <button data-v="tp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Pair strength</button>
+    <button data-v="cal"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendar</button>
+  </nav>
+  <div class="news"><div class="k">Update</div><b>Updated every morning</b><p>Rates, CPI, jobs and guidance re-scored every morning.</p><p style="margin-top:6px" id="lastUpd"></p><button class="btn" id="refresh" style="width:100%;margin:10px 0 0">Refresh data</button></div>
+  <div class="foot">
+    <a href="#" data-go="meth"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg>Methodology</a>
+  </div>
+  <div class="user"><i>TO</i><div><b>Trade O' Clock</b><small id="built">—</small></div></div>
+</aside>
+
+<div style="min-width:0">
+<style>
+.topbar{display:none}
+main{padding:20px 28px 64px;max-width:1400px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.hd h1{font-size:20px;font-weight:600;letter-spacing:-.3px}
+.hd p{color:var(--ink-3);font-size:12px}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+.tb{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid var(--line-2);border-radius:8px;background:var(--panel);font-size:12px;color:var(--ink-2)}
+.tb svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.8}
+.smp{color:var(--amber);border-color:rgba(232,176,75,.35)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-bottom:12px}
+.kpi{padding:16px 18px;border-left:1px solid var(--line)}
+.kpi:first-child{border-left:0}
+.kpi .l{color:var(--ink-3);font-size:12px}
+.kpi .v{font-size:24px;font-weight:500;letter-spacing:-.5px;margin:6px 0 4px}
+.kpi .d{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--ink-3)}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.g-up{background:var(--green)}.g-dn{background:var(--red)}.g-fl{background:var(--ink-3)}
+.grid{display:grid;gap:12px}
+.row2{grid-template-columns:minmax(0,1fr) 320px}
+.row3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:16px 18px 0}
+.ph .l{color:var(--ink-3);font-size:12px}
+.ph .big{font-size:28px;font-weight:500;letter-spacing:-.6px;margin-top:2px}
+.pb{padding:16px 18px}
+.chart-lg{position:relative;height:300px;padding:8px 12px 12px}
+.chip{min-height:30px;padding:0 12px;border-radius:8px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);cursor:pointer;font-size:12px}
+.chip:hover{color:var(--ink);background:var(--hover)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#000;border-color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:2px;background:var(--ink)}
+.legend i.b{background:repeating-linear-gradient(90deg,#8A8A8A 0 4px,transparent 4px 7px)}
+.ring{display:grid;place-items:center;position:relative;padding:8px 0 4px}
+.ring svg{width:220px;height:220px}
+.ring .c{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .c i{width:30px;height:30px;margin:0 auto 6px;border:1px solid var(--line-2);border-radius:8px;display:grid;place-items:center;font-style:normal;color:var(--ink-2)}
+.ring .c small{color:var(--ink-3);font-size:11px}
+.ring .c b{display:block;font-size:22px;font-weight:500;font-family:var(--mono)}
+.leg2{display:flex;justify-content:center;gap:14px;color:var(--ink-3);font-size:11px;padding-bottom:8px}
+.btn{display:flex;justify-content:center;align-items:center;gap:6px;width:calc(100% - 36px);margin:4px 18px 16px;min-height:34px;border:1px solid var(--line-2);border-radius:8px;background:var(--panel-2);font-size:12px;cursor:pointer}
+.btn:hover{background:var(--hover)}
+.ins{font-size:18px;line-height:1.35;letter-spacing:-.3px;color:var(--ink-2)}
+.ins b{color:var(--ink);font-weight:500}
+.str{display:grid;grid-template-columns:54px minmax(0,1fr) 28px;gap:9px 10px;align-items:center;font-size:12px}
+.bar{position:relative;height:6px;background:#1C1C1C;border-radius:3px}
+.bar::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--line-2)}
+.bar span{position:absolute;top:0;bottom:0;border-radius:3px;transition:width 1s var(--ease)}
+.bar .pos{left:50%;background:var(--ink)}.bar .neg{right:50%;background:#4A4A4A}
+.list .it{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:13px}
+.list .it:first-child{border-top:0;padding-top:0}
+.list .it small{display:block;color:var(--ink-3);font-size:11px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:3px 8px;border-radius:6px;border:1px solid var(--line-2);color:var(--ink-2);white-space:nowrap}
+.tag.hawk::before,.tag.dove::before,.tag.neut::before{content:"";width:6px;height:6px;border-radius:50%}
+.tag.hawk::before{background:var(--green)}.tag.dove::before{background:var(--red)}.tag.neut::before{background:var(--ink-3)}
+.view{display:none}.view.on{display:block;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.scrim{display:none}
+@media (max-width:1100px){.row2{grid-template-columns:minmax(0,1fr)}.row3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .side{position:fixed;left:0;top:0;bottom:0;width:260px;z-index:30;transform:translateX(-100%);transition:transform .4s var(--ease)}
+ .side.open{transform:none}
+ .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20;opacity:0;pointer-events:none;transition:opacity .3s}
+ .scrim.on{opacity:1;pointer-events:auto}
+ .topbar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;background:rgba(9,9,9,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px}
+ .topbar b{font-weight:600}
+ .burger{width:40px;height:40px;border:1px solid var(--line-2);border-radius:8px;background:var(--panel);display:grid;place-items:center;cursor:pointer}
+ .burger svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:1.8}
+ main{padding:16px 14px 56px}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kpi:nth-child(3){border-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--line)}
+ .chart-lg{height:240px}
+}
+</style>
+<div class="topbar">
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  <b style="display:flex;align-items:center;gap:8px"><img src="brand/logo-128.png" alt="" width="26" height="26"><span style="display:flex;flex-direction:column;gap:2px;font-weight:400"><b style="font-family:'Space Grotesk',var(--sans);font-size:16px;font-weight:700;letter-spacing:-.3px;line-height:1.1">Trade O' Clock</b><small style="font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)">Macro Terminal</small></span></b><span class="tb" style="color:var(--green);border-color:rgba(63,207,142,.35)">Live</span>
+</div>
+<main>
+
+<section class="view on" id="v-dash" aria-labelledby="h-dash">
+  <div class="hd">
+    <div><h1 id="h-dash"><span id="greet">Good evening</span></h1><p id="today"></p></div>
+    <div class="tools">
+      <span class="tb">Last 3 years</span>
+      <span class="tb"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg><span id="range"></span></span>
+      <span class="tb" id="upd">Loading data…</span>
+    </div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid row2" style="margin-bottom:12px">
+    <div class="panel">
+      <div class="ph"><div><div class="l">Policy rate gap · <span id="gapPair">USD − EUR</span></div><div class="big mono" id="gapNow"></div><div class="kpi" style="padding:0;border:0"><div class="d"><i class="dot g-up" id="gapDot"></i><span id="gapChg"></span></div></div></div>
+        <div class="chips" id="gapPick"></div></div>
+      <div class="chart-lg"><canvas id="chGap" role="img" aria-label="Policy rate gap over three years"></canvas></div>
+    </div>
+    <div class="panel">
+      <div class="ph"><div class="l">Risk mood</div><span class="tag" id="moodTag">—</span></div>
+      <div class="ring"><svg viewBox="0 0 220 220" id="ticks" aria-hidden="true"></svg>
+        <div class="c"><i>VIX</i><small id="vixL">—</small><b id="moodV">—</b></div></div>
+      <div class="leg2"><span><i class="dot" style="background:var(--ink)"></i> Risk-on</span><span><i class="dot" style="background:#333"></i> Risk-off</span></div>
+      <button class="btn" data-go="tp">View pair strength →</button>
+    </div>
+  </div>
+  <div class="grid row3">
+    <div class="panel pb">
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px"><span class="tb" style="min-height:26px">✦ Macro insight</span><span style="color:var(--ink-3);font-size:12px">Today</span></div>
+      <p class="ins" id="ins"></p>
+    </div>
+    <div class="panel pb">
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px"><span class="l" style="color:var(--ink-3);font-size:12px">Currency strength</span><button class="chip" data-go="cty" style="min-height:26px">Details</button></div>
+      <div class="str" id="strength"></div>
+    </div>
+    <div class="panel pb">
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px"><span style="color:var(--ink-3);font-size:12px">Next high-impact events</span><button class="chip" data-go="cal" style="min-height:26px">Calendar</button></div>
+      <div class="list" id="nextEv"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.sel{position:relative}
+.sel select{appearance:none;background:var(--panel);border:1px solid var(--line-2);border-radius:8px;min-height:36px;padding:0 34px 0 12px;font-size:13px;cursor:pointer}
+.sel::after{content:"";position:absolute;right:13px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--ink-3);border-bottom:1.5px solid var(--ink-3);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.vs{color:var(--ink-3);font-size:12px}
+.chart-tri{position:relative;height:220px;padding:4px 12px 0}
+.tri-f{display:flex;justify-content:space-between;gap:8px;margin:10px 18px 0;padding:10px 0 14px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-2)}
+.tri-f b{font-family:var(--mono);font-weight:500;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--ink-3);font-weight:400;font-size:12px;text-align:left;padding:0 12px 10px 0}
+#cotT td{padding-right:12px}
+td{padding:10px 0;border-top:1px solid var(--line)}
+td.n,th.n{text-align:right;font-family:var(--mono)}
+#cmpGrid .single{display:none}#cmpGrid.one .single{display:block}#cmpGrid.one .tri{display:none}
+.chart-md{position:relative;height:300px;padding:8px 12px 12px}
+.chart-sm{position:relative;height:180px;padding:8px 12px 12px}
+</style>
+<section class="view" id="v-cmp" aria-labelledby="h-cmp">
+  <div class="hd"><div><h1 id="h-cmp">Compare</h1><p>Policy rate, inflation and unemployment — side by side, last 36 months</p></div><span class="tb upd2"></span></div>
+  <div class="ctrl">
+    <div class="sel"><label for="cA" style="position:absolute;left:-9999px">First currency</label><select id="cA"></select></div>
+    <span class="vs">vs</span>
+    <div class="sel"><label for="cB" style="position:absolute;left:-9999px">Second currency</label><select id="cB"></select></div>
+    <div class="chips" role="group" aria-label="View">
+      <button class="chip" data-m="side" aria-pressed="true">Side by side</button>
+      <button class="chip" data-m="rate" aria-pressed="false">Policy rate</button>
+      <button class="chip" data-m="cpi" aria-pressed="false">Inflation</button>
+      <button class="chip" data-m="un" aria-pressed="false">Unemployment</button>
+    </div>
+    <div class="legend" style="margin-left:auto"><span><i id="liA"></i><b id="lgA">USD</b></span><span><i class="b" id="liB"></i><b id="lgB">EUR</b></span></div>
+  </div>
+  <div class="grid" id="cmpGrid">
+    <div class="grid row3 tri">
+      <div class="panel"><div class="ph"><div><div class="l">Policy rate</div></div></div><div class="chart-tri"><canvas id="t-rate" role="img" aria-label="Policy rate comparison"></canvas></div><div class="tri-f" id="f-rate"></div></div>
+      <div class="panel"><div class="ph"><div><div class="l">Inflation · CPI y/y</div></div></div><div class="chart-tri"><canvas id="t-cpi" role="img" aria-label="Inflation comparison"></canvas></div><div class="tri-f" id="f-cpi"></div></div>
+      <div class="panel"><div class="ph"><div><div class="l">Employment · unemployment rate</div></div></div><div class="chart-tri"><canvas id="t-un" role="img" aria-label="Unemployment comparison"></canvas></div><div class="tri-f" id="f-un"></div></div>
+    </div>
+    <div class="panel single"><div class="ph"><div class="l" id="cmpTitle">Policy rate</div></div><div class="chart-md"><canvas id="chMain" role="img" aria-label="Comparison chart"></canvas></div></div>
+    <div class="panel single"><div class="ph"><div class="l" id="diffTitle">Differential</div></div><div class="chart-sm"><canvas id="chDiff" role="img" aria-label="Differential chart"></canvas></div></div>
+    <div class="panel pb"><div class="l" style="color:var(--ink-3);font-size:12px;margin-bottom:10px">Snapshot</div><table id="snap"></table></div>
+  </div>
+</section>
+
+<style>
+.cc{cursor:pointer;transition:border-color .2s}
+.cc:hover{border-color:var(--line-2)}
+.cc .code{font-size:18px;font-weight:600}
+.cc .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.cc .st div{font-size:11px;color:var(--ink-3)}
+.cc .st b{display:block;font-family:var(--mono);font-size:16px;font-weight:500;color:var(--ink)}
+.prob{display:flex;height:24px;border-radius:6px;overflow:hidden;margin-top:8px;font-family:var(--mono);font-size:11px;gap:2px}
+.prob span{display:grid;place-items:center;border-radius:4px}
+.feed{display:flex;flex-direction:column;gap:8px}
+.fi{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:start;padding:14px 16px}
+.fi .when{color:var(--ink-3);font-size:12px}
+.fi .bank{font-size:12px;color:var(--ink-3);margin-bottom:2px}
+.fi .ttl{font-size:14px;font-weight:500;margin-bottom:4px}
+.fi .ln{color:var(--ink-2);font-size:13px}
+.fi .cf{font-family:var(--mono);font-size:11px;color:var(--ink-3);text-align:right;margin-top:6px}
+.plan .pair{font-family:var(--mono);font-size:18px;font-weight:500}
+.plan dl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px 12px;margin-top:14px;font-size:13px}
+.plan dt{color:var(--ink-3)}.plan dd{color:var(--ink-2)}
+.pil{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.pil span{display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:4px 8px;border-radius:6px;border:1px solid var(--line-2);color:var(--ink-2)}
+.pil b{font-weight:500}
+.blk{margin-top:14px}.blk h4{font-size:11px;font-weight:500;color:var(--ink-3);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+.blk p,.blk li{font-size:13px;color:var(--ink-2);line-height:1.55}.blk ul{padding-left:16px}
+.warn{margin-top:12px;font-size:12px;color:var(--amber);border:1px solid rgba(232,176,75,.3);border-radius:8px;padding:8px 10px}
+.pctbar{position:relative;height:6px;background:#1C1C1C;border-radius:3px;min-width:80px}
+.pctbar i{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:var(--ink)}
+@media (max-width:900px){#mkts{grid-template-columns:repeat(2,minmax(0,1fr))!important}#mkts .kpi:nth-child(odd){border-left:0}#mkts .kpi:nth-child(n+3){border-top:1px solid var(--line)}}
+.disc{color:var(--ink-3);font-size:12px;margin-top:16px}
+.sec{color:var(--ink-3);font-size:12px;margin:20px 0 10px}
+.tag.nw{color:var(--amber);border-color:rgba(232,176,75,.35);margin-top:6px}
+@media (max-width:900px){.fi{grid-template-columns:minmax(0,1fr)}.fi .cf{text-align:left}.plan dl{grid-template-columns:minmax(0,1fr);gap:2px}.plan dd{margin-bottom:8px}}
+</style>
+<section class="view" id="v-new" aria-labelledby="h-new">
+  <div class="hd"><div><h1 id="h-new">What's new</h1><p>Latest refresh: news, guidance, data prints and positioning — and what they could mean</p></div><span class="tb upd2"></span></div>
+  <p class="fl" id="nwSum" style="font-size:13px"></p>
+  <div class="sec">News and guidance · last 7 days</div>
+  <div class="feed" id="nwNews"></div>
+  <div class="sec">Latest data prints and decisions</div>
+  <div class="panel pb" style="overflow-x:auto"><table id="nwData"></table></div>
+  <div class="sec">Big players · latest COT week</div>
+  <div class="panel pb" style="overflow-x:auto"><table id="nwCot"></table></div>
+  <p class="disc">Impact is a general tendency, not a forecast. Data prints show the newest reading in each series; release dates are not tracked.</p>
+</section>
+<section class="view" id="v-cty" aria-labelledby="h-cty">
+  <div class="hd"><div><h1 id="h-cty">Countries</h1><p>Current settings, latest decision and next meeting · tap a card to compare</p></div><span class="tb upd2"></span></div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))" id="ctyGrid"></div>
+</section>
+<section class="view" id="v-gd" aria-labelledby="h-gd">
+  <div class="hd"><div><h1 id="h-gd">Forward guidance</h1><p>Every statement, press conference and speech — summarised and tagged</p></div><span class="tb upd2"></span></div>
+  <div class="chips" id="gdFilter" role="group" aria-label="Filter by bank" style="margin-bottom:12px"></div>
+  <div class="feed" id="feed"></div>
+</section>
+<section class="view" id="v-cot" aria-labelledby="h-cot">
+  <div class="hd"><div><h1 id="h-cot">Big players (COT)</h1><p id="cotSub">CFTC Commitments of Traders — what hedge funds and asset managers hold in futures</p></div><span class="tb upd2"></span></div>
+  <div class="panel" style="margin-bottom:12px"><div class="ph"><div><div class="l">Institutional net position · <span id="cotName"></span></div><div class="big mono" id="cotNow"></div><div class="kpi" style="padding:0;border:0"><div class="d"><i class="dot" id="cotDot"></i><span id="cotChg"></span></div></div></div><div class="chips" id="cotPick"></div></div>
+    <div class="chart-lg"><canvas id="chCot" role="img" aria-label="Net positioning over one year"></canvas></div></div>
+  <div class="panel pb" style="overflow-x:auto"><table id="cotT"></table></div>
+  <p class="disc">Currencies: leveraged funds (hedge funds, CTAs) + asset managers, CME futures. USD: ICE Dollar Index futures (small market). Gold: managed money, COMEX. Data is as of Tuesday and published Friday. 1-year range: 0% = most short in a year, 100% = most long.</p>
+</section>
+<section class="view" id="v-drv" aria-labelledby="h-drv">
+  <div class="hd"><div><h1 id="h-drv">Market drivers</h1><p>Oil, yields, fear gauge, gold — and the news themes moving currencies</p></div><span class="tb upd2"></span></div>
+  <div class="kpis" id="mkts" style="grid-template-columns:repeat(5,minmax(0,1fr))"></div>
+  <div class="feed" id="themes"></div>
+</section>
+<section class="view" id="v-tp" aria-labelledby="h-tp">
+  <div class="hd"><div><h1 id="h-tp">Pair strength</h1><p>Which currency is stronger, scored on fundamentals, big players (COT), news and risk mood</p></div><span class="tb upd2"></span></div>
+  <div id="xauPlan" style="margin-bottom:12px"></div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr))" id="plans"></div>
+  <p class="disc">For education only. This is not investment advice or a buy or sell call. Scores describe current data and do not predict prices.</p>
+</section>
+<section class="view" id="v-cal" aria-labelledby="h-cal">
+  <div class="hd"><div><h1 id="h-cal">Calendar</h1><p>Only inflation, jobs and rate decisions</p></div><span class="tb upd2"></span></div>
+  <div class="panel pb" style="overflow-x:auto"><table id="calT"></table></div>
+</section>
+<section class="view" id="v-meth" aria-labelledby="h-meth">
+  <div class="hd"><div><h1 id="h-meth">Methodology</h1><p>How the data is collected and how scores are calculated</p></div></div>
+  <div class="grid row3">
+    <div class="panel pb"><div class="l" style="color:var(--ink-3);font-size:12px;margin-bottom:10px">Data sources</div><div class="list" id="srcList"></div></div>
+    <div class="panel pb"><div class="l" style="color:var(--ink-3);font-size:12px;margin-bottom:10px">Currency score — 4 pillars (−10 to +10)</div><div class="list">
+      <div class="it"><div>1 · Fundamentals<small>Stance hawkish +2 / dovish −2 · rate up vs 6 months +1 · inflation >1 pt above target +1 · inflation rising +1 · unemployment falling +1 (each with its negative)</small></div></div>
+      <div class="it"><div>2 · Big players (COT)<small>Hedge funds + asset managers net position over 4 weeks: adding longs +1 · adding shorts −1 (moves under 2% of open interest = 0). Above 90% or below 10% of the 1-year range = crowded warning</small></div></div>
+      <div class="it"><div>3 · News and geopolitics<small>Each live theme (war, oil, tariffs, intervention…) adds +1/−1 to the currencies it helps or hurts, capped at ±2. Themes are researched daily</small></div></div>
+      <div class="it"><div>4 · Risk mood<small>VIX above 23 = risk-off: JPY, CHF, USD +1 · AUD, NZD, CAD, GBP −1. Below 17 the reverse</small></div></div>
+      <div class="it"><div>Gold (XAUUSD)<small>Real yield falling +1 / rising −1 · dollar score ≥4 −1 / ≤0 +1 · risk-off +1 · hedge-fund trend ±1 · news ±2 · central-bank buying +1. Supported at +2 or more, under pressure at −2 or less</small></div></div></div></div>
+
+    <div class="panel pb"><div class="l" style="color:var(--ink-3);font-size:12px;margin-bottom:10px">Pair strength</div><p class="fl" style="font-size:13px;line-height:1.6">Pairs whose two currencies differ by 4 or more points are listed. Confidence is High when 3–4 pillars agree and none disagree, Medium when 2 agree, otherwise Low. The stronger currency is the one with the higher score. This is education, not investment advice.</p>
+      <p class="fl" style="font-size:13px;line-height:1.6;margin-top:10px">Quarterly series (New Zealand CPI and unemployment, Swiss unemployment, older Australian CPI) are plotted at the quarter's last month.</p></div>
+  </div>
+</section>
+</main>
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

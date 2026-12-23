@@ -1,0 +1,438 @@
+{
+ "updated": "2026-12-23",
+ "banks": {
+  "USD": {
+   "bank": "Federal Reserve",
+   "rate": 4.25,
+   "rateLabel": "4.00–4.25%",
+   "decisionDate": "2026-12-09",
+   "lastAction": "Hiked 25 bp (12–0 vote)",
+   "stance": "hawk",
+   "conf": 80,
+   "summary": "Second hike of the cycle under Chair Warsh; the updated dot plot points to two more hikes in 2027 as inflation runs above target.",
+   "next": "2027-01-27",
+   "expect": "More hikes signalled for 2027; Williams, Bowman and Hammack lean hawkish; ~82% priced for a January hike",
+   "src": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  "EUR": {
+   "bank": "European Central Bank",
+   "rate": 2.75,
+   "rateLabel": "2.75% (deposit rate)",
+   "decisionDate": "2026-12-17",
+   "lastAction": "Hiked 25 bp (third hike of 2026)",
+   "stance": "hawk",
+   "conf": 60,
+   "summary": "Deposit rate raised to 2.75% with euro-area inflation at 3.7%, driven by energy; staff see inflation at 3.1% in 2026 and 2027, and Lagarde gave no pre-set path, while many analysts call this the last hike.",
+   "next": "2027-02-04",
+   "expect": "Hold expected in Feb (Lagarde's last meeting); Rehn and Kazaks keep further 2027 tightening on the table",
+   "src": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+  },
+  "GBP": {
+   "bank": "Bank of England",
+   "rate": 4.0,
+   "rateLabel": "4.00%",
+   "decisionDate": "2026-12-17",
+   "lastAction": "Held at 4% (5–4 vote; 4 wanted a hike)",
+   "stance": "hawk",
+   "conf": 55,
+   "summary": "Surprise hold with Bailey casting the deciding vote against an ~80% priced hike; the statement says a hike as soon as February is possible, with new forecasts and January pay deals in focus.",
+   "next": "2027-02-04",
+   "expect": "Feb hike possible if energy stays high; vote was razor-close",
+   "src": "https://babypips.com/news/headline-baileys-swing-vote-and-the-pounds-wild-thursday-2026-12-18"
+  },
+  "JPY": {
+   "bank": "Bank of Japan",
+   "rate": 1.5,
+   "rateLabel": "1.50%",
+   "decisionDate": "2026-12-18",
+   "lastAction": "Hiked 25 bp to 1.50% (7–2 vote)",
+   "stance": "hawk",
+   "conf": 65,
+   "summary": "Policy rate lifted to a 31-year high as core inflation hit a one-year high; the Bank still signals more tightening, but Ueda gave no timetable and the yen gave back its post-decision gains.",
+   "next": "2027-01",
+   "expect": "Gradual path; most economists had seen 1.75% by end-March, but Ueda signalled patience",
+   "src": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
+  },
+  "AUD": {
+   "bank": "Reserve Bank of Australia",
+   "rate": 4.85,
+   "rateLabel": "4.85%",
+   "decisionDate": "2026-12-08",
+   "lastAction": "Held (unanimous) after five hikes in 2026",
+   "stance": "neut",
+   "conf": 70,
+   "summary": "Cash rate held at an 18-year high; the December minutes say the board sees plausible cases for both higher and lower rates in 2027, with policy likely to stay restrictive for a while as upside inflation risk lingers and the jobs market softens.",
+   "next": "2027-02-09",
+   "expect": "Hold expected in Feb; markets lean to a cut as the next move (mid–late 2027); Q4 CPI on 27 Jan key",
+   "src": "https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html"
+  },
+  "NZD": {
+   "bank": "Reserve Bank of NZ",
+   "rate": 3.0,
+   "rateLabel": "3.00%",
+   "decisionDate": "2026-12-09",
+   "lastAction": "Hiked 25 bp (consensus)",
+   "stance": "hawk",
+   "conf": 80,
+   "summary": "Third hike of 2026 with CPI above the 1–3% band; the new OCR track shows earlier and slightly higher hikes, and further increases are described as likely.",
+   "next": "2027-02-10",
+   "expect": "More hikes likely in 2027, but Q3 GDP (+0.3% q/q) missed ~0.5% forecasts",
+   "src": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+  },
+  "CAD": {
+   "bank": "Bank of Canada",
+   "rate": 2.75,
+   "rateLabel": "2.75%",
+   "decisionDate": "2026-12-09",
+   "lastAction": "Hiked 25 bp (second in a row)",
+   "stance": "neut",
+   "conf": 65,
+   "summary": "Rate now described as neutral; the Bank dropped October's hint that more hikes could be needed, and economists expect a pause in January.",
+   "next": "2027-01-27",
+   "expect": "Pause expected in January; Nov CPI cooled to 2.4%",
+   "src": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+  },
+  "CHF": {
+   "bank": "Swiss National Bank",
+   "rate": 0.0,
+   "rateLabel": "0.00%",
+   "decisionDate": "2026-12-10",
+   "lastAction": "Held at 0%",
+   "stance": "neut",
+   "conf": 70,
+   "summary": "Policy rate kept at zero while other banks tighten; the SNB notes first signs of broader inflation dynamics and stays ready to adjust or intervene in FX.",
+   "next": "2027-03",
+   "expect": "Some economists see a March hike",
+   "src": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-23T19:00",
+   "c": "USD",
+   "e": "PCE inflation + Q3 GDP (approx. time)",
+   "f": "Core PCE +0.2% m/m exp. (prior 0.3%), ~3.3% y/y · Q3 GDP 4.3% exp. · also durables, jobless claims"
+  },
+  {
+   "t": "2026-12-23T19:00",
+   "c": "CAD",
+   "e": "GDP m/m (Oct)",
+   "f": "—"
+  },
+  {
+   "t": "2026-12-25T05:00",
+   "c": "JPY",
+   "e": "Tokyo CPI y/y (Dec) + Japan unemployment (Nov)",
+   "f": "Nov 2.8%, core 2.9%"
+  },
+  {
+   "t": "2027-01-06T15:30",
+   "c": "EUR",
+   "e": "Euro-area flash HICP y/y (Dec) (approx. time)",
+   "f": "Nov 3.7%"
+  },
+  {
+   "t": "2027-01-08T19:00",
+   "c": "USD",
+   "e": "Nonfarm payrolls / unemployment (Dec)",
+   "f": "Nov unemployment 4.0%"
+  },
+  {
+   "t": "2027-01-08T19:00",
+   "c": "CAD",
+   "e": "Labour Force Survey (Dec) (approx. date)",
+   "f": "Nov unemployment 6.4%"
+  },
+  {
+   "t": "2027-01-13T19:00",
+   "c": "USD",
+   "e": "CPI y/y (Dec)",
+   "f": "Nov 3.7%"
+  },
+  {
+   "t": "2027-01-27T06:00",
+   "c": "AUD",
+   "e": "CPI y/y (Q4)",
+   "f": "—"
+  },
+  {
+   "t": "2027-01-27T20:15",
+   "c": "CAD",
+   "e": "BoC rate decision",
+   "f": "2.75% now · pause expected"
+  },
+  {
+   "t": "2027-01-28T00:30",
+   "c": "USD",
+   "e": "FOMC rate decision",
+   "f": "4.00–4.25% now"
+  },
+  {
+   "t": "2027-02-04T17:30",
+   "c": "GBP",
+   "e": "BoE rate decision + MPR",
+   "f": "4.00% now"
+  },
+  {
+   "t": "2027-02-04T18:45",
+   "c": "EUR",
+   "e": "ECB rate decision (Lagarde's last)",
+   "f": "2.75% now · hold expected"
+  },
+  {
+   "t": "2027-02-09T09:00",
+   "c": "AUD",
+   "e": "RBA rate decision",
+   "f": "4.85% now"
+  },
+  {
+   "t": "2027-02-10T06:30",
+   "c": "NZD",
+   "e": "RBNZ rate decision",
+   "f": "3.00% now"
+  }
+ ],
+ "feed": [
+  {
+   "d": "2026-12-22",
+   "k": "EUR",
+   "t": "ECB speaker: Kazaks (Latvia)",
+   "ty": "hawk",
+   "cf": 55,
+   "ln": "Kazaks said some further rate increase may still be needed, pushing back on the idea that December was the last hike.",
+   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+  },
+  {
+   "d": "2026-12-22",
+   "k": "AUD",
+   "t": "RBA minutes (December meeting)",
+   "ty": "neut",
+   "cf": 60,
+   "ln": "Minutes show the board keeping both a hike and a cut on the table for 2027; restrictive settings are expected to stay for some time while inflation risks tilt higher.",
+   "src": "https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/"
+  },
+  {
+   "d": "2026-12-18",
+   "k": "USD",
+   "t": "Fed speaker: Williams (New York)",
+   "ty": "hawk",
+   "cf": 70,
+   "ln": "Williams warned that heavy AI investment spending could add to price pressure and argue for higher rates.",
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+  },
+  {
+   "d": "2026-12-18",
+   "k": "JPY",
+   "t": "BoJ policy decision and Ueda press conference",
+   "ty": "hawk",
+   "cf": 65,
+   "ln": "Rate raised to 1.50% on a 7–2 vote; more tightening signalled without a set pace, so the yen's early gains faded.",
+   "src": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
+  },
+  {
+   "d": "2026-12-18",
+   "k": "EUR",
+   "t": "ECB speakers incl. Rehn",
+   "ty": "hawk",
+   "cf": 55,
+   "ln": "After the hike to 2.75%, officials kept a cautiously hawkish tone and left room for further tightening in 2027.",
+   "src": "https://fxnx.com/en/analysis/archive/2026-12-18"
+  },
+  {
+   "d": "2026-12-17",
+   "k": "USD",
+   "t": "Fed speaker: Hammack (Cleveland)",
+   "ty": "hawk",
+   "cf": 70,
+   "ln": "Hammack said she expects further rate increases ahead, adding to the hawkish chorus after the December hike.",
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+  },
+  {
+   "d": "2026-12-17",
+   "k": "EUR",
+   "t": "ECB monetary policy decision",
+   "ty": "hawk",
+   "cf": 60,
+   "ln": "Deposit rate up 25 bp to 2.75% to contain energy-led inflation of 3.7%; analysts widely see it as the final hike of this cycle.",
+   "src": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+  },
+  {
+   "d": "2026-12-17",
+   "k": "GBP",
+   "t": "BoE Monetary Policy Summary",
+   "ty": "neut",
+   "cf": 60,
+   "ln": "Bank Rate held at 4% on a 5–4 split against a priced-in hike; Bailey says the path depends on energy prices, assessed meeting by meeting.",
+   "src": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+  },
+  {
+   "d": "2026-12-16",
+   "k": "USD",
+   "t": "Fed speakers: Williams (15 Dec), Bowman (16 Dec)",
+   "ty": "hawk",
+   "cf": 75,
+   "ln": "Williams said borrowing costs may need to rise further next year; Bowman said her focus is on upside inflation risks.",
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+  },
+  {
+   "d": "2026-12-10",
+   "k": "CHF",
+   "t": "SNB monetary policy assessment",
+   "ty": "neut",
+   "cf": 70,
+   "ln": "Held at 0%; watching early signs of broader inflation and ready to act, including in FX markets.",
+   "src": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+  },
+  {
+   "d": "2026-12-09",
+   "k": "USD",
+   "t": "FOMC statement and press conference",
+   "ty": "hawk",
+   "cf": 80,
+   "ln": "Unanimous 25 bp hike to 4.00–4.25%; projections show two more hikes in 2027.",
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm"
+  },
+  {
+   "d": "2026-12-09",
+   "k": "CAD",
+   "t": "BoC rate announcement",
+   "ty": "neut",
+   "cf": 65,
+   "ln": "Second straight hike to 2.75%, described as neutral; hint of further hikes removed.",
+   "src": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+  },
+  {
+   "d": "2026-12-09",
+   "k": "NZD",
+   "t": "RBNZ Monetary Policy Statement",
+   "ty": "hawk",
+   "cf": 80,
+   "ln": "OCR up to 3% by consensus; higher, earlier rate track and further increases flagged.",
+   "src": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+  },
+  {
+   "d": "2026-12-08",
+   "k": "AUD",
+   "t": "RBA decision and media conference",
+   "ty": "neut",
+   "cf": 70,
+   "ln": "Unanimous hold at 4.85% after five 2026 hikes; conditions to stay restrictive, no easing in view.",
+   "src": "https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html"
+  },
+  {
+   "d": "2026-11-30",
+   "k": "JPY",
+   "t": "Governor Ueda speech, Nagoya",
+   "ty": "hawk",
+   "cf": 75,
+   "ln": "Pre-hike style language: decisions 'including the next meeting'; markets read it as a December signal.",
+   "src": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"
+  },
+  {
+   "d": "2026-11-05",
+   "k": "GBP",
+   "t": "BoE Monetary Policy Summary",
+   "ty": "hawk",
+   "cf": 65,
+   "ln": "8–1 vote to raise Bank Rate to 4% as a precaution against renewed inflation pressure.",
+   "src": "https://www.cmegroup.com/education/events/econoday/642804"
+  },
+  {
+   "d": "2026-10-29",
+   "k": "EUR",
+   "t": "ECB press conference",
+   "ty": "hawk",
+   "cf": 70,
+   "ln": "Held at 2.50%; a hike was discussed, and the council stays meeting-by-meeting with upside inflation risks.",
+   "src": "https://tradingeconomics.com/euro-area/interest-rate/news/582770"
+  }
+ ],
+ "themes": [
+  {
+   "d": "2026-12-22",
+   "title": "US–Iran conflict: record tanker attacks lift Brent to ~$94",
+   "cat": "War / oil",
+   "summary": "Iran's IRGC Navy said four more tankers were set ablaze near Hormuz on 22 Dec, taking December's count to a record 35 vessels hit; Brent settled 3.6% higher at $93.90, and disruption is spreading to the Oman coast and Gulf of Oman LNG transfers.",
+   "impact": {
+    "CAD": 1,
+    "USD": 1,
+    "XAU": 1,
+    "JPY": -1,
+    "EUR": -1
+   },
+   "src": "https://tilt.now/news/story/2026-12-22-brent-crude-settles-3-63-higher-after-iran-hits-record-35-263uy9tucdnlkotg0c59jzno2"
+  },
+  {
+   "d": "2026-12-22",
+   "title": "Hawkish Fed keeps US 10-year yield above 5%",
+   "cat": "Rates",
+   "summary": "The US 10-year yield held around 5.01% on 22 Dec with ~85% odds of a January Fed hike; the dollar index eased to about 106.0 after eight straight weekly gains, with EUR/USD near 1.072.",
+   "impact": {
+    "USD": 1,
+    "NZD": -1,
+    "XAU": -1
+   },
+   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+  },
+  {
+   "d": "2026-12-22",
+   "title": "Gold: high real yields vs steady central-bank buying",
+   "cat": "Gold",
+   "summary": "Spot gold slipped below $3,600 on 22 Dec, its lowest in about three weeks and down over 16% in 2026, as the US 10-year yield holds near 5% and ~85% odds of a January Fed hike raise the cost of holding bullion; central-bank buying remains a structural support.",
+   "impact": {
+    "XAU": -1
+   },
+   "src": "https://www.fxbrokertrust.com/insights/rate-hike-bets-lift-us-yields-gold-under-pressure-near-3600"
+  },
+  {
+   "d": "2026-12-22",
+   "title": "UK Q3 growth revised down to 0.6%",
+   "cat": "Growth",
+   "summary": "The ONS cut Q3 GDP growth to 0.6% q/q from 0.7% (consensus unchanged), with energy bills set to jump over 25% in January, adding to the BoE's stagflation dilemma after its surprise hold.",
+   "impact": {
+    "GBP": -1
+   },
+   "src": "https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says"
+  },
+  {
+   "d": "2026-12-21",
+   "title": "BoJ hikes but yen slips back toward 162; intervention risk",
+   "cat": "Intervention",
+   "summary": "The BoJ's hike to 1.50% took effect on 21 Dec, yet USD/JPY held near 161.7, inside the zone where Japan intervened in 2024; traders keep flagging the risk of Tokyo buying yen.",
+   "impact": {
+    "JPY": 1
+   },
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+  },
+  {
+   "d": "2026-12-17",
+   "title": "BoE surprise hold splits from ECB hike",
+   "cat": "Rates",
+   "summary": "The BoE held at 4% on a 5–4 vote when a hike was about 80% priced, while the ECB hiked to 2.75%; sterling finished the week last among the majors.",
+   "impact": {
+    "GBP": -1
+   },
+   "src": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
+  },
+  {
+   "d": "2026-12-17",
+   "title": "NZ growth miss keeps kiwi near 2009 lows",
+   "cat": "Growth",
+   "summary": "New Zealand Q3 GDP grew 0.3% q/q against about 0.5% expected, with Q2 revised to zero; NZD/USD trades near its weakest since March 2009 despite RBNZ hikes.",
+   "impact": {
+    "NZD": -1
+   },
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+  },
+  {
+   "d": "2026-12-10",
+   "title": "US–China trade truce extended past 10 Jan",
+   "cat": "Trade",
+   "summary": "Trump said the Busan trade truce, due to expire 10 Jan, will be extended, keeping the tariff and rare-earth/chip understandings in place; no end date was given.",
+   "impact": {
+    "AUD": 1
+   },
+   "src": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+  }
+ ]
+}
