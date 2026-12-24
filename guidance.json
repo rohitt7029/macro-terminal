@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -11,7 +11,7 @@
    "conf": 80,
    "summary": "Second hike of the cycle under Chair Warsh; the updated dot plot points to two more hikes in 2027 as inflation runs above target.",
    "next": "2027-01-27",
-   "expect": "More hikes signalled for 2027; Williams, Bowman and Hammack lean hawkish; ~82% priced for a January hike",
+   "expect": "More hikes signalled for 2027; Nov core PCE 3.4% y/y (highest since Oct 2023) keeps a January hike largely priced",
    "src": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   "EUR": {
@@ -48,10 +48,10 @@
    "lastAction": "Hiked 25 bp to 1.50% (7–2 vote)",
    "stance": "hawk",
    "conf": 65,
-   "summary": "Policy rate lifted to a 31-year high as core inflation hit a one-year high; the Bank still signals more tightening, but Ueda gave no timetable and the yen gave back its post-decision gains.",
+   "summary": "Policy rate at a 31-year high after the December hike; on 24 Dec Ueda said the basic stance is still to keep raising rates, with AI-driven demand one factor for timing, but gave no sign of an imminent move.",
    "next": "2027-01",
    "expect": "Gradual path; most economists had seen 1.75% by end-March, but Ueda signalled patience",
-   "src": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
+   "src": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
   },
   "AUD": {
    "bank": "Reserve Bank of Australia",
@@ -87,9 +87,9 @@
    "lastAction": "Hiked 25 bp (second in a row)",
    "stance": "neut",
    "conf": 65,
-   "summary": "Rate now described as neutral; the Bank dropped October's hint that more hikes could be needed, and economists expect a pause in January.",
+   "summary": "Rate now described as neutral; the summary of deliberations showed a clear consensus for the December hike and members no longer expect inflation to keep rising, pointing to a softer Q4.",
    "next": "2027-01-27",
-   "expect": "Pause expected in January; Nov CPI cooled to 2.4%",
+   "expect": "Pause expected in January; Oct GDP +0.2% m/m in line",
    "src": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
   },
   "CHF": {
@@ -108,22 +108,10 @@
  },
  "events": [
   {
-   "t": "2026-12-23T19:00",
-   "c": "USD",
-   "e": "PCE inflation + Q3 GDP (approx. time)",
-   "f": "Core PCE +0.2% m/m exp. (prior 0.3%), ~3.3% y/y · Q3 GDP 4.3% exp. · also durables, jobless claims"
-  },
-  {
-   "t": "2026-12-23T19:00",
-   "c": "CAD",
-   "e": "GDP m/m (Oct)",
-   "f": "—"
-  },
-  {
    "t": "2026-12-25T05:00",
    "c": "JPY",
    "e": "Tokyo CPI y/y (Dec) + Japan unemployment (Nov)",
-   "f": "Nov 2.8%, core 2.9%"
+   "f": "Nov 2.8%, core 2.9% · Dec exp. 3.0%, core 3.2%"
   },
   {
    "t": "2027-01-06T15:30",
@@ -193,6 +181,33 @@
   }
  ],
  "feed": [
+  {
+   "d": "2026-12-24",
+   "k": "JPY",
+   "t": "BoJ Governor Ueda speech (Keidanren)",
+   "ty": "hawk",
+   "cf": 55,
+   "ln": "Ueda repeated that the Bank will keep raising rates if the outlook holds, naming AI-led demand as one input for timing, but gave no hint of a near-term move.",
+   "src": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+  },
+  {
+   "d": "2026-12-23",
+   "k": "CAD",
+   "t": "BoC summary of deliberations (December)",
+   "ty": "neut",
+   "cf": 60,
+   "ln": "Council reached a clear consensus to hike to 2.75% but no longer sees inflation rising further and expects a softer fourth quarter, consistent with a pause.",
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+  },
+  {
+   "d": "2026-12-23",
+   "k": "JPY",
+   "t": "BoJ minutes (October meeting)",
+   "ty": "hawk",
+   "cf": 50,
+   "ln": "Members agreed further hikes are needed, split between holding for now and moving quickly toward neutral.",
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+  },
   {
    "d": "2026-12-22",
    "k": "EUR",
@@ -349,10 +364,20 @@
  ],
  "themes": [
   {
-   "d": "2026-12-22",
-   "title": "US–Iran conflict: record tanker attacks lift Brent to ~$94",
+   "d": "2026-12-24",
+   "title": "Yen stuck near 162 despite BoJ hike; intervention risk",
+   "cat": "Intervention",
+   "summary": "USD/JPY held around 161.8 on 24 Dec after Ueda gave no sign of a quick follow-up hike, inside the zone where Japan intervened in 2024.",
+   "impact": {
+    "JPY": 1
+   },
+   "src": "https://finscans.com/news/2026/12/24/boj-governor-ueda-cites-moderate-recovery-as-usdjpy-trades"
+  },
+  {
+   "d": "2026-12-23",
+   "title": "US–Iran conflict: tanker attacks keep Brent near $94",
    "cat": "War / oil",
-   "summary": "Iran's IRGC Navy said four more tankers were set ablaze near Hormuz on 22 Dec, taking December's count to a record 35 vessels hit; Brent settled 3.6% higher at $93.90, and disruption is spreading to the Oman coast and Gulf of Oman LNG transfers.",
+   "summary": "Brent held near $93.90 after December's record 35 tanker attacks, though WTI fell 3.7% on 23 Dec on higher Saudi exports and a US stock build, and Trump said there is no immediate plan for US military action against Iran.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -360,29 +385,39 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://tilt.now/news/story/2026-12-22-brent-crude-settles-3-63-higher-after-iran-hits-record-35-263uy9tucdnlkotg0c59jzno2"
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
   },
   {
-   "d": "2026-12-22",
-   "title": "Hawkish Fed keeps US 10-year yield above 5%",
+   "d": "2026-12-23",
+   "title": "Hot core PCE keeps US 10-year yield above 5%",
    "cat": "Rates",
-   "summary": "The US 10-year yield held around 5.01% on 22 Dec with ~85% odds of a January Fed hike; the dollar index eased to about 106.0 after eight straight weekly gains, with EUR/USD near 1.072.",
+   "summary": "November core PCE rose to 3.4% y/y, the highest since October 2023, and Q3 GDP was confirmed at 4.3%; the 10-year yield held at 5.02% and the dollar index rose to about 106.35.",
    "impact": {
     "USD": 1,
     "NZD": -1,
     "XAU": -1
    },
-   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
   },
   {
-   "d": "2026-12-22",
+   "d": "2026-12-23",
    "title": "Gold: high real yields vs steady central-bank buying",
    "cat": "Gold",
-   "summary": "Spot gold slipped below $3,600 on 22 Dec, its lowest in about three weeks and down over 16% in 2026, as the US 10-year yield holds near 5% and ~85% odds of a January Fed hike raise the cost of holding bullion; central-bank buying remains a structural support.",
+   "summary": "Spot gold steadied around $3,620 on 23 Dec after slipping below $3,600, but is down over 16% in 2026 with the US 10-year near 5% and a January Fed hike largely priced; central-bank buying remains a structural support.",
    "impact": {
     "XAU": -1
    },
-   "src": "https://www.fxbrokertrust.com/insights/rate-hike-bets-lift-us-yields-gold-under-pressure-near-3600"
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+  },
+  {
+   "d": "2026-12-23",
+   "title": "US–China trade truce extended to July 2027",
+   "cat": "Trade",
+   "summary": "The US and China agreed to extend their trade truce by six months to 10 July 2027, keeping the tariff understandings in place.",
+   "impact": {
+    "AUD": 1
+   },
+   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
   },
   {
    "d": "2026-12-22",
@@ -393,16 +428,6 @@
     "GBP": -1
    },
    "src": "https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says"
-  },
-  {
-   "d": "2026-12-21",
-   "title": "BoJ hikes but yen slips back toward 162; intervention risk",
-   "cat": "Intervention",
-   "summary": "The BoJ's hike to 1.50% took effect on 21 Dec, yet USD/JPY held near 161.7, inside the zone where Japan intervened in 2024; traders keep flagging the risk of Tokyo buying yen.",
-   "impact": {
-    "JPY": 1
-   },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
   },
   {
    "d": "2026-12-17",
@@ -423,16 +448,6 @@
     "NZD": -1
    },
    "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
-  },
-  {
-   "d": "2026-12-10",
-   "title": "US–China trade truce extended past 10 Jan",
-   "cat": "Trade",
-   "summary": "Trump said the Busan trade truce, due to expire 10 Jan, will be extended, keeping the tariff and rare-earth/chip understandings in place; no end date was given.",
-   "impact": {
-    "AUD": 1
-   },
-   "src": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
   }
  ]
 }
