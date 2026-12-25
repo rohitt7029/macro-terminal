@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -11,7 +11,7 @@
    "conf": 80,
    "summary": "Second hike of the cycle under Chair Warsh; the updated dot plot points to two more hikes in 2027 as inflation runs above target.",
    "next": "2027-01-27",
-   "expect": "More hikes signalled for 2027; Nov core PCE 3.4% y/y (highest since Oct 2023) keeps a January hike largely priced",
+   "expect": "Futures price ~85% odds of a 25 bp hike in January and two hikes in 2027; Nov core PCE 3.4% y/y",
    "src": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   "EUR": {
@@ -24,7 +24,7 @@
    "conf": 60,
    "summary": "Deposit rate raised to 2.75% with euro-area inflation at 3.7%, driven by energy; staff see inflation at 3.1% in 2026 and 2027, and Lagarde gave no pre-set path, while many analysts call this the last hike.",
    "next": "2027-02-04",
-   "expect": "Hold expected in Feb (Lagarde's last meeting); Rehn and Kazaks keep further 2027 tightening on the table",
+   "expect": "Hold expected in Feb (Lagarde's last meeting): Stournaras calls a pause very likely, while Rehn and Kazaks keep 2027 tightening on the table",
    "src": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
   },
   "GBP": {
@@ -49,8 +49,8 @@
    "stance": "hawk",
    "conf": 65,
    "summary": "Policy rate at a 31-year high after the December hike; on 24 Dec Ueda said the basic stance is still to keep raising rates, with AI-driven demand one factor for timing, but gave no sign of an imminent move.",
-   "next": "2027-01",
-   "expect": "Gradual path; most economists had seen 1.75% by end-March, but Ueda signalled patience",
+   "next": "2027-01-22",
+   "expect": "Hold widely expected on 21–22 Jan with a new Outlook Report; Reuters poll sees 1.75% by end-March. Tokyo core CPI 3.1% in Dec supports further hikes",
    "src": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
   },
   "AUD": {
@@ -101,17 +101,17 @@
    "stance": "neut",
    "conf": 70,
    "summary": "Policy rate kept at zero while other banks tighten; the SNB notes first signs of broader inflation dynamics and stays ready to adjust or intervene in FX.",
-   "next": "2027-03",
+   "next": "2027-03-18",
    "expect": "Some economists see a March hike",
    "src": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
   }
  },
  "events": [
   {
-   "t": "2026-12-25T05:00",
-   "c": "JPY",
-   "e": "Tokyo CPI y/y (Dec) + Japan unemployment (Nov)",
-   "f": "Nov 2.8%, core 2.9% · Dec exp. 3.0%, core 3.2%"
+   "t": "2027-01-06T06:00",
+   "c": "AUD",
+   "e": "CPI y/y (Nov, monthly)",
+   "f": "Oct 4.9%"
   },
   {
    "t": "2027-01-06T15:30",
@@ -136,6 +136,36 @@
    "c": "USD",
    "e": "CPI y/y (Dec)",
    "f": "Nov 3.7%"
+  },
+  {
+   "t": "2027-01-18T19:00",
+   "c": "CAD",
+   "e": "CPI y/y (Dec)",
+   "f": "Nov 2.4%"
+  },
+  {
+   "t": "2027-01-19T12:30",
+   "c": "GBP",
+   "e": "UK labour market report",
+   "f": "Unemployment 4.6% (OECD, Sep)"
+  },
+  {
+   "t": "2027-01-20T12:30",
+   "c": "GBP",
+   "e": "CPI y/y (Dec)",
+   "f": "Nov 3.6%"
+  },
+  {
+   "t": "2027-01-21T06:00",
+   "c": "AUD",
+   "e": "Labour force / unemployment (Dec)",
+   "f": "Nov 4.8%"
+  },
+  {
+   "t": "2027-01-22T08:30",
+   "c": "JPY",
+   "e": "BoJ rate decision + Outlook Report (approx. time)",
+   "f": "1.50% now · hold expected"
   },
   {
    "t": "2027-01-27T06:00",
@@ -181,6 +211,15 @@
   }
  ],
  "feed": [
+  {
+   "d": "2026-12-24",
+   "k": "EUR",
+   "t": "ECB speaker: Stournaras (Greece)",
+   "ty": "neut",
+   "cf": 60,
+   "ln": "After 75 bp of hikes this year, Stournaras sees a pause at the next meeting as very likely and no need for a forceful response, citing lower energy prices since the last forecasts.",
+   "src": "https://finance.yahoo.com/economy/policy/articles/highlights-reuters-interview-ecb-policymaker-100156432.html"
+  },
   {
    "d": "2026-12-24",
    "k": "JPY",
@@ -364,20 +403,20 @@
  ],
  "themes": [
   {
-   "d": "2026-12-24",
-   "title": "Yen stuck near 162 despite BoJ hike; intervention risk",
+   "d": "2026-12-25",
+   "title": "Yen near 162 as Tokyo inflation picks up; intervention risk",
    "cat": "Intervention",
-   "summary": "USD/JPY held around 161.8 on 24 Dec after Ueda gave no sign of a quick follow-up hike, inside the zone where Japan intervened in 2024.",
+   "summary": "USD/JPY traded around 161.9 on 24 Dec, near levels that have drawn official warnings; Tokyo core CPI then rose to 3.1% in December from 2.9%, just under the 3.2% forecast but supportive of more BoJ hikes.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://finscans.com/news/2026/12/24/boj-governor-ueda-cites-moderate-recovery-as-usdjpy-trades"
+   "src": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
   },
   {
-   "d": "2026-12-23",
-   "title": "US–Iran conflict: tanker attacks keep Brent near $94",
+   "d": "2026-12-25",
+   "title": "US–Iran conflict: tanker attacks go on, Brent near $91",
    "cat": "War / oil",
-   "summary": "Brent held near $93.90 after December's record 35 tanker attacks, though WTI fell 3.7% on 23 Dec on higher Saudi exports and a US stock build, and Trump said there is no immediate plan for US military action against Iran.",
+   "summary": "Brent settled at $90.80 on 24 Dec after a 3.5% drop the day before, when Trump said he had no near-term plan to strike Iran; tankers were still hit off Oman on 24 Dec, and the US disputes Iranian claims of mine strikes near Hormuz.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -385,59 +424,59 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+   "src": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
   },
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "title": "Hot core PCE keeps US 10-year yield above 5%",
    "cat": "Rates",
-   "summary": "November core PCE rose to 3.4% y/y, the highest since October 2023, and Q3 GDP was confirmed at 4.3%; the 10-year yield held at 5.02% and the dollar index rose to about 106.35.",
+   "summary": "November core PCE was 3.4% y/y and the US 10-year yield is about 5.02%; futures price roughly 85% odds of a January hike. The dollar index eased to 106.13 on 24 Dec but is up about 8% in 2026, its best year since 2022.",
    "impact": {
     "USD": 1,
     "NZD": -1,
     "XAU": -1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+   "src": "https://wtvbam.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
   },
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "title": "Gold: high real yields vs steady central-bank buying",
    "cat": "Gold",
-   "summary": "Spot gold steadied around $3,620 on 23 Dec after slipping below $3,600, but is down over 16% in 2026 with the US 10-year near 5% and a January Fed hike largely priced; central-bank buying remains a structural support.",
+   "summary": "Spot gold firmed above $3,650 at one point on 24 Dec as the dollar eased, but a US 10-year yield near 5% and a largely priced January Fed hike remain headwinds; central-bank buying is still a structural support.",
    "impact": {
     "XAU": -1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
   },
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "title": "US–China trade truce extended to July 2027",
    "cat": "Trade",
-   "summary": "The US and China agreed to extend their trade truce by six months to 10 July 2027, keeping the tariff understandings in place.",
+   "summary": "The truce was extended by six months to 10 July 2027 and confirmed by China's Commerce Ministry, removing the January expiry risk; the yuan rose 0.42% to 6.681 per dollar, while a US chip-export bill remains a friction point.",
    "impact": {
     "AUD": 1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
   },
   {
    "d": "2026-12-22",
-   "title": "UK Q3 growth revised down to 0.6%",
+   "title": "UK growth cut to 0.6% after BoE's surprise hold",
    "cat": "Growth",
-   "summary": "The ONS cut Q3 GDP growth to 0.6% q/q from 0.7% (consensus unchanged), with energy bills set to jump over 25% in January, adding to the BoE's stagflation dilemma after its surprise hold.",
+   "summary": "Q3 GDP growth was revised down to 0.6% q/q from 0.7%, with energy bills set to jump over 25% in January; this follows the BoE's 5–4 vote to hold at 4% on 17 Dec, when a hike had been mostly priced.",
    "impact": {
     "GBP": -1
    },
    "src": "https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says"
   },
   {
-   "d": "2026-12-17",
-   "title": "BoE surprise hold splits from ECB hike",
-   "cat": "Rates",
-   "summary": "The BoE held at 4% on a 5–4 vote when a hike was about 80% priced, while the ECB hiked to 2.75%; sterling finished the week last among the majors.",
+   "d": "2026-12-22",
+   "title": "Canada faces 50% US auto tariff on 1 January",
+   "cat": "Tariffs",
+   "summary": "The US tariff on Canadian vehicles and parts is due to double to 50% on 1 Jan 2027, though no formal order had been reported; Carney says a deal is almost there but may not be signed until the new year.",
    "impact": {
-    "GBP": -1
+    "CAD": -1
    },
-   "src": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
+   "src": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html"
   },
   {
    "d": "2026-12-17",
