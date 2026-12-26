@@ -415,20 +415,30 @@
  ],
  "themes": [
   {
+   "d": "2026-12-26",
+   "title": "Canada faces 50% US auto tariff on 1 January",
+   "cat": "Tariffs",
+   "summary": "The US tariff on Canadian cars, trucks, auto parts and steel is due to rise to 50% on 1 Jan 2027. As of 26 Dec no formal order had been issued and no extension announced; Canada's chief negotiator said on 23 Dec there is no timeline for restarting formal talks.",
+   "impact": {
+    "CAD": -1
+   },
+   "src": "https://www.prokerala.com/news/articles/a1853669.html"
+  },
+  {
    "d": "2026-12-25",
    "title": "Yen stuck near 162: hot Tokyo CPI vs record budget; intervention risk",
    "cat": "Intervention",
-   "summary": "USD/JPY was capped just under 162 on 25 Dec, with traders wary of intervention. Tokyo core CPI rose to 3.1% in December, but the cabinet also approved a record ¥151.7 trillion FY2027 budget with ¥39.5 trillion of new bonds, keeping fiscal worries alive.",
+   "summary": "USD/JPY traded near 161.9 on 25 Dec, a fifth straight weekly fall for the yen, with traders wary of intervention. Tokyo core CPI rose to 3.1% in December, but the cabinet also approved a record ¥151.7 trillion FY2027 budget, keeping fiscal worries alive.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://www.economies.com/forex/usd-jpy-news/yen-steadies-as-tokyo-inflation-accelerates-amid-fiscal-concerns-51361"
+   "src": "https://tradingeconomics.com/japan/currency"
   },
   {
    "d": "2026-12-25",
    "title": "US–Iran conflict: ship attacks widen, Brent near $91",
    "cat": "War / oil",
-   "summary": "Brent ended the holiday-shortened week at $90.80 (+0.9%). A tanker was hit off Saudi Arabia on 25 Dec after attacks near Oman a day earlier; Trump renewed his warnings to Iran, while Washington rejects Tehran's claims of mine strikes near Hormuz.",
+   "summary": "Brent settled at $90.80 on 24 Dec (+0.9% on the week). On 25 Dec a tanker was hit by a projectile off Al Jubail, Saudi Arabia (UKMTO), a day after attacks near Oman, and Kuwait reported a drone attack from Iraqi territory. Iran says two more tankers struck mines near Hormuz; Washington disputes that and says the strait is open.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -436,33 +446,23 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+   "src": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
   },
   {
    "d": "2026-12-25",
    "title": "Gold: high real yields vs steady central-bank buying",
    "cat": "Gold",
-   "summary": "Spot gold was quoted near $3,650 in thin Christmas trade on 25 Dec, but it is heading for its weakest calendar year since 2013 as a US 10-year yield near 5% and January Fed hike pricing weigh; central-bank buying is still a structural support.",
+   "summary": "Spot gold is near $3,640, a third straight weekly loss, and is heading for its weakest calendar year since 2013 as a US 10-year yield near 5% and January Fed hike pricing weigh. Central-bank demand is mixed: China bought about 20 tonnes in November, its 25th month in a row, while Australia's RBA sold nearly half its gold.",
    "impact": {
     "XAU": -1
    },
-   "src": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
-  },
-  {
-   "d": "2026-12-25",
-   "title": "Canada faces 50% US auto tariff on 1 January",
-   "cat": "Tariffs",
-   "summary": "The US tariff on Canadian vehicles and parts is due to double to 50% on 1 Jan 2027. No formal order had been reported as of 25 Dec, and the US ambassador has said the deadline could be pushed back briefly if talks make enough progress.",
-   "impact": {
-    "CAD": -1
-   },
-   "src": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight"
+   "src": "https://www.ndfxbonus.com/fomc-minutes-china-pmi-daily-market-update-dec-26-2026/"
   },
   {
    "d": "2026-12-24",
    "title": "Hot core PCE keeps US 10-year yield above 5%",
    "cat": "Rates",
-   "summary": "November core PCE was 3.4% y/y and the US 10-year yield is about 5.02%; futures price roughly 85% odds of a January hike. The dollar index eased to 106.13 on 24 Dec but is up about 8% in 2026, its best year since 2022.",
+   "summary": "November core PCE was 3.4% y/y and the US 10-year yield is about 5.02%; futures price roughly 85% odds of a January hike. The dollar index eased to about 106 in thin holiday trade, ending an eight-week winning run, but is up about 8% in 2026, its best year since 2022.",
    "impact": {
     "USD": 1,
     "NZD": -1,
