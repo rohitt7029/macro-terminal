@@ -159,7 +159,7 @@
    "t": "2027-01-19T12:30",
    "c": "GBP",
    "e": "UK labour market report",
-   "f": "Unemployment 4.6% (OECD, Sep)"
+   "f": "Unemployment 4.7% (3 months to Oct)"
   },
   {
    "t": "2027-01-20T12:30",
@@ -418,11 +418,11 @@
    "d": "2026-12-26",
    "title": "Canada faces 50% US auto tariff on 1 January",
    "cat": "Tariffs",
-   "summary": "The US tariff on Canadian cars, trucks, auto parts and steel is due to rise to 50% on 1 Jan 2027. As of 26 Dec no formal order had been issued and no extension announced; Canada's chief negotiator said on 23 Dec there is no timeline for restarting formal talks.",
+   "summary": "The US tariff on Canadian autos and parts is due to double from 25% to 50% on 1 Jan 2027. As of 26 Dec no formal order, deal or extension had been announced; talks are reported stuck on steel, though a lower-rate quota for vehicles has seen some progress.",
    "impact": {
     "CAD": -1
    },
-   "src": "https://www.prokerala.com/news/articles/a1853669.html"
+   "src": "https://www.thehawk.in/news/world/america/trump-faces-new-year-deadline-on-canada-tariffs"
   },
   {
    "d": "2026-12-25",
@@ -438,7 +438,7 @@
    "d": "2026-12-25",
    "title": "US–Iran conflict: ship attacks widen, Brent near $91",
    "cat": "War / oil",
-   "summary": "Brent settled at $90.80 on 24 Dec (+0.9% on the week). On 25 Dec a tanker was hit by a projectile off Al Jubail, Saudi Arabia (UKMTO), a day after attacks near Oman, and Kuwait reported a drone attack from Iraqi territory. Iran says two more tankers struck mines near Hormuz; Washington disputes that and says the strait is open.",
+   "summary": "Brent settled at $90.80 on 24 Dec (+0.9% on the week). On 25 Dec a tanker was hit by a projectile off Al Jubail, Saudi Arabia (UKMTO), a day after attacks near Oman, and Kuwait reported a drone attack from Iraqi territory. Iran claims several more tankers hit mines near Hormuz; this is unverified and Washington disputes it.",
    "impact": {
     "CAD": 1,
     "USD": 1,
