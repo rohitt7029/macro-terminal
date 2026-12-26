@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -108,6 +108,18 @@
  },
  "events": [
   {
+   "t": "2026-12-28T05:20",
+   "c": "JPY",
+   "e": "BoJ Summary of Opinions (Dec meeting) (approx. time)",
+   "f": "1.50% now"
+  },
+  {
+   "t": "2026-12-31T00:30",
+   "c": "USD",
+   "e": "FOMC minutes (8–9 Dec meeting)",
+   "f": "4.00–4.25% now"
+  },
+  {
    "t": "2027-01-06T06:00",
    "c": "AUD",
    "e": "CPI y/y (Nov, monthly)",
@@ -128,7 +140,7 @@
   {
    "t": "2027-01-08T19:00",
    "c": "CAD",
-   "e": "Labour Force Survey (Dec) (approx. date)",
+   "e": "Labour Force Survey (Dec)",
    "f": "Nov unemployment 6.4%"
   },
   {
@@ -404,19 +416,19 @@
  "themes": [
   {
    "d": "2026-12-25",
-   "title": "Yen near 162 as Tokyo inflation picks up; intervention risk",
+   "title": "Yen stuck near 162: hot Tokyo CPI vs record budget; intervention risk",
    "cat": "Intervention",
-   "summary": "USD/JPY traded around 161.9 on 24 Dec, near levels that have drawn official warnings; Tokyo core CPI then rose to 3.1% in December from 2.9%, just under the 3.2% forecast but supportive of more BoJ hikes.",
+   "summary": "USD/JPY was capped just under 162 on 25 Dec, with traders wary of intervention. Tokyo core CPI rose to 3.1% in December, but the cabinet also approved a record ¥151.7 trillion FY2027 budget with ¥39.5 trillion of new bonds, keeping fiscal worries alive.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+   "src": "https://www.economies.com/forex/usd-jpy-news/yen-steadies-as-tokyo-inflation-accelerates-amid-fiscal-concerns-51361"
   },
   {
    "d": "2026-12-25",
-   "title": "US–Iran conflict: tanker attacks go on, Brent near $91",
+   "title": "US–Iran conflict: ship attacks widen, Brent near $91",
    "cat": "War / oil",
-   "summary": "Brent settled at $90.80 on 24 Dec after a 3.5% drop the day before, when Trump said he had no near-term plan to strike Iran; tankers were still hit off Oman on 24 Dec, and the US disputes Iranian claims of mine strikes near Hormuz.",
+   "summary": "Brent ended the holiday-shortened week at $90.80 (+0.9%). A tanker was hit off Saudi Arabia on 25 Dec after attacks near Oman a day earlier; Trump renewed his warnings to Iran, while Washington rejects Tehran's claims of mine strikes near Hormuz.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -424,7 +436,27 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+   "src": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+  },
+  {
+   "d": "2026-12-25",
+   "title": "Gold: high real yields vs steady central-bank buying",
+   "cat": "Gold",
+   "summary": "Spot gold was quoted near $3,650 in thin Christmas trade on 25 Dec, but it is heading for its weakest calendar year since 2013 as a US 10-year yield near 5% and January Fed hike pricing weigh; central-bank buying is still a structural support.",
+   "impact": {
+    "XAU": -1
+   },
+   "src": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+  },
+  {
+   "d": "2026-12-25",
+   "title": "Canada faces 50% US auto tariff on 1 January",
+   "cat": "Tariffs",
+   "summary": "The US tariff on Canadian vehicles and parts is due to double to 50% on 1 Jan 2027. No formal order had been reported as of 25 Dec, and the US ambassador has said the deadline could be pushed back briefly if talks make enough progress.",
+   "impact": {
+    "CAD": -1
+   },
+   "src": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight"
   },
   {
    "d": "2026-12-24",
@@ -437,16 +469,6 @@
     "XAU": -1
    },
    "src": "https://wtvbam.com/2026/12/24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce/"
-  },
-  {
-   "d": "2026-12-24",
-   "title": "Gold: high real yields vs steady central-bank buying",
-   "cat": "Gold",
-   "summary": "Spot gold firmed above $3,650 at one point on 24 Dec as the dollar eased, but a US 10-year yield near 5% and a largely priced January Fed hike remain headwinds; central-bank buying is still a structural support.",
-   "impact": {
-    "XAU": -1
-   },
-   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
   },
   {
    "d": "2026-12-24",
@@ -467,16 +489,6 @@
     "GBP": -1
    },
    "src": "https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says"
-  },
-  {
-   "d": "2026-12-22",
-   "title": "Canada faces 50% US auto tariff on 1 January",
-   "cat": "Tariffs",
-   "summary": "The US tariff on Canadian vehicles and parts is due to double to 50% on 1 Jan 2027, though no formal order had been reported; Carney says a deal is almost there but may not be signed until the new year.",
-   "impact": {
-    "CAD": -1
-   },
-   "src": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html"
   },
   {
    "d": "2026-12-17",
