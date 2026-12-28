@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -48,10 +48,10 @@
    "lastAction": "Hiked 25 bp to 1.50% (7–2 vote)",
    "stance": "hawk",
    "conf": 65,
-   "summary": "Policy rate at a 31-year high after the December hike; on 24 Dec Ueda said the basic stance is still to keep raising rates, with AI-driven demand one factor for timing, but gave no sign of an imminent move.",
+   "summary": "Policy rate at a 31-year high after the December hike; the 28 Dec Summary of Opinions shows most members favour further hikes, decided meeting by meeting with no preset pace, and see the weak yen as an upside price risk, while a minority preferred to wait.",
    "next": "2027-01-22",
    "expect": "Hold widely expected on 21–22 Jan with a new Outlook Report; Reuters poll sees 1.75% by end-March. Tokyo core CPI 3.1% in Dec supports further hikes",
-   "src": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
   },
   "AUD": {
    "bank": "Reserve Bank of Australia",
@@ -107,12 +107,6 @@
   }
  },
  "events": [
-  {
-   "t": "2026-12-28T05:20",
-   "c": "JPY",
-   "e": "BoJ Summary of Opinions (Dec meeting) (approx. time)",
-   "f": "1.50% now"
-  },
   {
    "t": "2026-12-31T00:30",
    "c": "USD",
@@ -223,6 +217,15 @@
   }
  ],
  "feed": [
+  {
+   "d": "2026-12-28",
+   "k": "JPY",
+   "t": "BoJ Summary of Opinions (December meeting)",
+   "ty": "hawk",
+   "cf": 60,
+   "ln": "Most members back further hikes without a preset pace, see financial conditions as still far from restrictive and flag weak-yen price risks; two comments preferred waiting, and one noted cuts could be needed if momentum turned.",
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+  },
   {
    "d": "2026-12-24",
    "k": "EUR",
@@ -415,20 +418,20 @@
  ],
  "themes": [
   {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "title": "Canada faces 50% US auto tariff on 1 January",
    "cat": "Tariffs",
-   "summary": "The US tariff on Canadian autos and parts is due to double from 25% to 50% on 1 Jan 2027. As of 27 Dec no formal order, deal or extension had been published; talks show progress on a lower-rate vehicle quota but remain stuck on steel and on US demands over Canada's third-country trade deals.",
+   "summary": "The US tariff on Canadian cars, trucks and parts is due to double from 25% to 50% on 1 Jan 2027. As of 28 Dec there was no confirmed deal and no formal order; Carney has said a deal is close but may slip into the new year, and the US ambassador says the deadline could be extended if talks progress.",
    "impact": {
     "CAD": -1
    },
-   "src": "https://www.archyde.com/order-yet-50-duty-increase-canadian-autos-january-1/"
+   "src": "https://canadianinquirer.net/2026/12/28/carney-says-canada-nearing-u-s-trade-deal-as-trumps-50-auto-tariff-threat-looms/"
   },
   {
    "d": "2026-12-27",
-   "title": "US–Iran conflict: more tanker-mine claims, Brent near $91",
+   "title": "Gulf conflict: new tanker hit and Houthi strike claims, Brent near $91",
    "cat": "War / oil",
-   "summary": "Iran says four oil tankers hit mines in and around the Strait of Hormuz since Friday 25 Dec; the claims are not independently verified, and US Central Command rejected similar claims earlier in December. February Brent settled at $90.80 on 24 Dec (+0.9% on the week) after Trump ruled out immediate military action.",
+   "summary": "A tanker was hit by a projectile off Jubail, Saudi Arabia, late on 26 Dec, and the Houthis claimed attacks on Jeddah and Riyadh on 27 Dec; Iran also says four tankers struck mines near Hormuz, which is not independently verified. February Brent last settled at $90.80 on 24 Dec.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -436,27 +439,27 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz"
+   "src": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
   },
   {
-   "d": "2026-12-25",
-   "title": "Yen stuck near 162: record budget and intervention risk",
+   "d": "2026-12-28",
+   "title": "Yen stuck near 162: intervention risk and BoJ concern",
    "cat": "Intervention",
-   "summary": "USD/JPY traded near 161.9 on 25 Dec, a fifth straight weekly fall for the yen, with traders wary of intervention. Tokyo core CPI rose to 3.1% in December, just under the 3.2% forecast, but the cabinet also approved a record ¥151.7 trillion FY2027 budget, keeping fiscal worries alive.",
+   "summary": "USD/JPY was last near 162 (about 161.8 on 25 Dec) in thin holiday trade, with Tokyo having warned of bold action if needed. The BoJ's 28 Dec Summary of Opinions shows members worried that yen weakness could push prices up further, while a record ¥151.7 trillion FY2027 budget keeps fiscal worries alive.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://tradingeconomics.com/japan/currency"
+   "src": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222"
   },
   {
-   "d": "2026-12-25",
+   "d": "2026-12-28",
    "title": "Gold: high real yields vs steady central-bank buying",
    "cat": "Gold",
-   "summary": "Spot gold is near $3,640, a third straight weekly loss, and is heading for its weakest calendar year since 2013 as a US 10-year yield near 5% and January Fed hike pricing weigh. Central-bank demand is mixed: China bought about 20 tonnes in November, its 25th month in a row, while Australia's RBA sold nearly half its gold.",
+   "summary": "Spot gold was near $3,630 early on 28 Dec after a third straight weekly loss and is heading for its weakest calendar year since 2013 as a US 10-year yield near 5% and January Fed hike pricing weigh. Central-bank demand is mixed: China bought about 20 tonnes in November, its 25th month in a row, while Australia's RBA sold nearly half its gold.",
    "impact": {
     "XAU": -1
    },
-   "src": "https://www.ndfxbonus.com/fomc-minutes-china-pmi-daily-market-update-dec-26-2026/"
+   "src": "https://www.chaincatcher.com/en/article/2315755"
   },
   {
    "d": "2026-12-24",
@@ -474,11 +477,11 @@
    "d": "2026-12-24",
    "title": "US–China trade truce extended to July 2027",
    "cat": "Trade",
-   "summary": "The truce was extended by six months to 10 July 2027 and confirmed by China's Commerce Ministry, removing the January expiry risk; the yuan rose 0.42% to 6.681 per dollar, while a US chip-export bill remains a friction point.",
+   "summary": "The truce was extended by six months to 10 July 2027, removing the January expiry risk. A US chip-equipment export bill is the main friction point: Trump said on 24 Dec he would sign it, the deadline is around 1–2 January, and China has promised countermeasures.",
    "impact": {
     "AUD": 1
    },
-   "src": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
+   "src": "https://longbridge.com/en/news/309797543"
   },
   {
    "d": "2026-12-23",
