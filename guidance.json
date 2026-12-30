@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -11,7 +11,7 @@
    "conf": 80,
    "summary": "Second hike of the cycle under Chair Warsh; the updated dot plot points to two more hikes in 2027 as inflation runs above target.",
    "next": "2027-01-27",
-   "expect": "Futures price roughly 85% odds of a 25 bp hike in January and two hikes in 2027; FOMC minutes on 30 Dec; Nov core PCE 3.4% y/y",
+   "expect": "Futures price about 83–85% odds of a 25 bp hike in January and about 63% of another in March; December FOMC minutes due 30 Dec (US time); Nov core PCE 3.4% y/y",
    "src": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   "EUR": {
@@ -129,13 +129,13 @@
    "t": "2027-01-06T15:30",
    "c": "EUR",
    "e": "Euro-area flash HICP y/y (Dec) (approx. time)",
-   "f": "Nov 3.7%"
+   "f": "Nov 3.7% · early forecast 3.7%"
   },
   {
    "t": "2027-01-08T19:00",
    "c": "USD",
    "e": "Nonfarm payrolls / unemployment (Dec)",
-   "f": "Nov unemployment 4.0%"
+   "f": "Nov payrolls −6k, unemployment 4.0% · early forecasts +70k, 4.1%"
   },
   {
    "t": "2027-01-08T19:00",
@@ -430,30 +430,40 @@
  ],
  "themes": [
   {
-   "d": "2026-12-28",
-   "title": "US strikes Cuba: dollar firms, stocks slip",
+   "d": "2026-12-30",
+   "title": "Gold falls to about $3,540 ahead of the Fed minutes",
+   "cat": "Gold",
+   "summary": "Spot gold lost about 1.3% on 29 Dec and traded near $3,542 early on 30 Dec, some 36% below January's record and heading for its worst year since 2013. Higher Treasury yields and January Fed hike pricing are the main weights.",
+   "impact": {
+    "XAU": -1
+   },
+   "src": "https://www.iux24.com/news/gold-price-today-20261230/"
+  },
+  {
+   "d": "2026-12-29",
+   "title": "US strikes on Cuba: markets take it in stride",
    "cat": "Geopolitics",
-   "summary": "The US struck a military facility and naval shipyard in the Port of Havana on 28 Dec, saying it targeted Cuba's drone and missile programme; Cuba cut diplomatic ties. The dollar rose and US stocks opened lower in thin holiday trade, while gold and the yen fell rather than drawing haven demand.",
+   "summary": "The 28 Dec US strikes hit a naval shipyard and a military site in Havana, and Trump has said the operation may go further. The dollar held Monday's gains on 29 Dec while Asian shares mostly rose, so the market reaction has been limited so far.",
    "impact": {
     "USD": 1
    },
-   "src": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+   "src": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
   },
   {
-   "d": "2026-12-28",
+   "d": "2026-12-29",
    "title": "Canada faces 50% US auto tariff on 1 January",
    "cat": "Tariffs",
-   "summary": "The US tariff on Canadian vehicles is due to double from 25% to 50% on 1 Jan 2027, but as of 28 Dec no order had been issued setting out its scope or legal basis. Carney says a deal is close but may slip into the new year, and the US ambassador has said the date could move if talks advance.",
+   "summary": "The US tariff on Canadian vehicles is due to double from 25% to 50% on 1 Jan 2027, but reports on 29 Dec said no order had been issued as of the day before and no extension or interim deal had been announced. Washington has said a short postponement is possible if talks progress; autos, steel and aluminium remain unresolved.",
    "impact": {
     "CAD": -1
    },
-   "src": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826"
+   "src": "https://thebostonreport.com/2026/12/29/canada-auto-tariffs-automakers-friday-deadline"
   },
   {
-   "d": "2026-12-28",
-   "title": "Gulf conflict: tanker attacks vs US push for Iran talks, Brent near $91",
+   "d": "2026-12-29",
+   "title": "Gulf conflict: tanker attacks continue, Iran talks stall, Brent near $90",
    "cat": "War / oil",
-   "summary": "Another tanker was hit off Khasab, Oman, on 27 Dec, a day after Iran's military said four vessels struck mines near Hormuz. Washington has proposed direct talks, but Tehran has set conditions including an end to the US naval blockade; Brent traded around $90–91 on 28 Dec.",
+   "summary": "A projectile exploded near a tanker south of Al Faw, Iraq, on 29 Dec, a day after a tanker was struck in the Strait of Hormuz off Khasab. Iran refuses talks unless sanctions and the US naval blockade are lifted; Brent traded around $90 on 29 Dec, up nearly 50% this year.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -461,49 +471,37 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://www.arabnews.jp/en/business/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3002113"
+   "src": "https://www.kitco.com/news/off-the-wire/2026-12-29/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
   },
   {
-   "d": "2026-12-28",
+   "d": "2026-12-29",
    "title": "Yen at weakest since July near 163: intervention risk",
    "cat": "Intervention",
-   "summary": "USD/JPY rose about 0.5% to around 162.7 on 28 Dec, the weakest yen since late July, nearing the 164 area that preceded July's joint Japan–US intervention. Finance Minister Katayama's 11 Dec pledge of decisive action stands, and Tokyo publishes its latest monthly intervention data on 30 Dec.",
+   "summary": "USD/JPY was steady near 162.8 on 29 Dec after touching 162.91 on 28 Dec, the weakest yen since 30 July and close to the 164 area that preceded the summer intervention of ¥15.4 trillion. Finance Minister Katayama's 11 Dec pledge of decisive action stands; Tokyo's intervention total for 27 Nov–28 Dec is due later on 30 Dec.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://www.babypips.com/news/explainer-currency-intervention-what-official-warnings-usdjpy-2026-12-29"
+   "src": "https://www.kitco.com/news/off-the-wire/2026-12-29/dollar-pauses-after-rally-investors-take-cuba-strike-stride"
   },
   {
-   "d": "2026-12-28",
-   "title": "Gold slips to about $3,600 as Fed hike bets build",
-   "cat": "Gold",
-   "summary": "Spot gold fell about 1% to around $3,600 on 28 Dec, and is heading for its worst year since 2013, down more than 16%, as a firm dollar and January Fed hike pricing weigh. It did not gain from the Cuba strike; steady buying by China's central bank remains a longer-term support.",
-   "impact": {
-    "XAU": -1
-   },
-   "src": "https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"
-  },
-  {
-   "d": "2026-12-28",
-   "title": "Hot core PCE keeps US 10-year yield above 5%",
+   "d": "2026-12-29",
+   "title": "US 10-year yield at 5.06% as markets price a January hike",
    "cat": "Rates",
-   "summary": "November core PCE was 3.4% y/y, the US 10-year yield is about 5.03% and futures price roughly 85% odds of a January hike. The dollar index rose about 0.3% to 106.4 on 28 Dec, near a 21-month high, ahead of the FOMC minutes on 30 Dec.",
+   "summary": "The US 10-year yield rose to 5.06% on 29 Dec and futures price about 83% odds of a January hike after November core PCE of 3.4% y/y. The dollar index was about 106.4, on course for its best year since 2022, ahead of the FOMC minutes on 30 Dec; Trump attacked the Fed's rate policy on 27 Dec.",
    "impact": {
     "USD": 1,
     "NZD": -1,
     "XAU": -1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+   "src": "https://www.schwab.com/learn/story/stock-market-update-open"
   },
   {
    "d": "2026-12-28",
-   "title": "US–China truce holds as chip export bill nears law",
+   "title": "US–China: chip export bill becomes law on 1 January",
    "cat": "Trade",
-   "summary": "Trump said he will not sign the chip export-control bill but will let it become law, expected in early January, and China has warned of countermeasures. The wider trade truce, extended to 10 July 2027, remains in place.",
-   "impact": {
-    "AUD": 1
-   },
-   "src": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+   "summary": "Trump will not sign the chip export-control bill, but it is set to become law on 1 Jan without his signature, and Beijing has warned of retaliation. The wider trade truce runs to 10 July 2027, so the direct currency effect is unclear for now.",
+   "impact": {},
+   "src": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature"
   },
   {
    "d": "2026-12-23",
