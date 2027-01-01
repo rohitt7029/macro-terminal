@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -11,7 +11,7 @@
    "conf": 80,
    "summary": "Second hike of the cycle under Chair Warsh. The December minutes show all participants backed the move, almost all see further increases as likely appropriate, and a couple saw merit in a 50 bp step as progress on inflation stalled.",
    "next": "2027-01-27",
-   "expect": "FedWatch showed about 85% odds of a 25 bp hike in January (28 Dec) and pricing changed little after the minutes; the dot plot points to two or more hikes in 2027; Nov core PCE 3.4% y/y",
+   "expect": "FedWatch showed about 88% odds of a 25 bp hike in January (31 Dec, up from 85%); the dot plot points to two or more hikes in 2027. Weekly jobless claims stayed low at 188k; Nov core PCE 3.4% y/y",
    "src": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   "EUR": {
@@ -37,7 +37,7 @@
    "conf": 55,
    "summary": "Surprise hold with Bailey casting the deciding vote against an ~80% priced hike; the statement says a hike as soon as February is possible, with new forecasts and January pay deals in focus.",
    "next": "2027-02-04",
-   "expect": "Feb hike possible if energy stays high; vote was razor-close",
+   "expect": "Markets priced about 83% odds of a 25 bp hike on 4 Feb (31 Dec); depends on energy prices, and the December vote was razor-close",
    "src": "https://babypips.com/news/headline-baileys-swing-vote-and-the-pounds-wild-thursday-2026-12-18"
   },
   "JPY": {
@@ -114,6 +114,18 @@
    "f": "Nov 1.4%"
   },
   {
+   "t": "2027-01-05T18:30",
+   "c": "EUR",
+   "e": "Germany flash HICP y/y (Dec) (approx. time)",
+   "f": "Nov 2.7% · early forecast 2.9%"
+  },
+  {
+   "t": "2027-01-05T20:30",
+   "c": "USD",
+   "e": "ISM manufacturing PMI (Dec)",
+   "f": "Nov 55.4 · forecast ~55.0"
+  },
+  {
    "t": "2027-01-06T06:00",
    "c": "AUD",
    "e": "CPI y/y (Nov, monthly)",
@@ -124,6 +136,12 @@
    "c": "EUR",
    "e": "Euro-area flash HICP y/y (Dec) (approx. time)",
    "f": "Nov 3.7% · early forecast 3.7%"
+  },
+  {
+   "t": "2027-01-07T20:30",
+   "c": "USD",
+   "e": "ISM services PMI (Dec)",
+   "f": "Nov 55.8 · forecast 55.3"
   },
   {
    "t": "2027-01-08T19:00",
@@ -195,13 +213,13 @@
    "t": "2027-01-28T00:30",
    "c": "USD",
    "e": "FOMC rate decision",
-   "f": "4.00–4.25% now · 25 bp hike ~85% priced (28 Dec)"
+   "f": "4.00–4.25% now · 25 bp hike ~88% priced (31 Dec)"
   },
   {
    "t": "2027-02-04T17:30",
    "c": "GBP",
    "e": "BoE rate decision + MPR",
-   "f": "4.00% now"
+   "f": "4.00% now · 25 bp hike ~83% priced (31 Dec)"
   },
   {
    "t": "2027-02-04T18:45",
@@ -442,40 +460,40 @@
  ],
  "themes": [
   {
-   "d": "2026-12-30",
-   "title": "Gold slips to about $3,525 after hawkish Fed minutes",
+   "d": "2026-12-31",
+   "title": "Gold rebounds on last day but ends 2026 down about 17%",
    "cat": "Gold",
-   "summary": "Spot gold closed near $3,525 on 30 Dec, down about 0.5%, after touching $3,514, its weakest since late November, and is on track for its worst year since 2013. A firmer dollar and rate-hike expectations outweigh steady official buying: China added 20 tonnes in November.",
+   "summary": "Gold rose about 1.6% to near $3,590 on 31 Dec after touching its lowest since late November a day earlier. It still closed its worst year since 2013, weighed down by Fed hikes, high real yields and a strong dollar.",
    "impact": {
     "XAU": -1
    },
-   "src": "https://www.fxleaders.com/news/2026/12/30/gold-price-forecast-xauusd-fed-minutes-central-bank-buying/"
+   "src": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261"
   },
   {
-   "d": "2026-12-30",
-   "title": "US–Cuba: Washington sends terms, Havana denies talks",
+   "d": "2026-12-31",
+   "title": "US–Cuba: Americans told to shelter or leave, Havana on alert",
    "cat": "Geopolitics",
-   "summary": "After the 28 Dec US strikes in Havana, Trump said Secretary of State Rubio was sent to deliver US terms and that contacts are daily, while Cuba's UN envoy said there have been no talks since the attack. The market reaction has stayed limited.",
+   "summary": "On 31 Dec the US embassy told Americans in Cuba to limit their movements, shelter in place or leave, and Reuters reported armed vehicles and soldiers posted in Havana. Washington has threatened overwhelming force if Cuba retaliates, while Cuba denies any negotiation.",
    "impact": {
     "USD": 1
    },
-   "src": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+   "src": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
   },
   {
-   "d": "2026-12-30",
-   "title": "Canada: 50% US auto tariff deadline on 1 January, still no order",
+   "d": "2026-12-31",
+   "title": "US lifts tariff on Canadian cars and core parts to 35%, not 50%",
    "cat": "Tariffs",
-   "summary": "The US tariff on Canadian vehicles is due to double from 25% to 50% on 1 Jan 2027, but no order had been signed as of reports on 30 Dec. USTR Greer has said a delay of some weeks is possible if a deal is within reach; no deal or extension has been announced.",
+   "summary": "Trump signed a proclamation on 31 Dec raising the tariff on Canadian passenger vehicles from 25% to 35% and setting 35% on core auto parts, applied to the non-US content of USMCA-qualifying goods. It starts after a Federal Register notice, with no date given; Prime Minister Carney called it unjustified and said Canada may respond.",
    "impact": {
     "CAD": -1
    },
-   "src": "https://unbiasedheadlines.com/article/canada-faces-jan-1-threat-of-50-auto-tariffs-as-cuba-strike-fallout-reaches"
+   "src": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
   },
   {
-   "d": "2026-12-30",
-   "title": "Houthi threat to Saudi ports adds to Gulf risk, but US stock build pulls oil lower",
+   "d": "2026-12-31",
+   "title": "Brent jumps about 7% to $90 as US weighs new Iran strikes",
    "cat": "War / oil",
-   "summary": "The Houthis claimed four attacks in Saudi Arabia and told ships to avoid seven Saudi ports, and a tanker was hit at Aramco's Jazan refinery on 30 Dec. Brent still eased to about $88 early that day and WTI fell about 2% as US crude stocks rose by 5 million barrels; Iran talks remain stalled.",
+   "summary": "Brent settled at $90.33 on 31 Dec, up about 7% on the day and roughly 48% in 2026. Houthi attacks on Saudi Arabia continued, including a warning to evacuate a Riyadh tower, and Trump told Axios he has not yet decided whether to resume large-scale strikes on Iran.",
    "impact": {
     "CAD": 1,
     "USD": 1,
@@ -483,29 +501,29 @@
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+   "src": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
   },
   {
-   "d": "2026-12-30",
-   "title": "Yen near 162: Tokyo reports zero intervention for December",
+   "d": "2026-12-31",
+   "title": "Yen ends the year near 163 with intervention risk in focus",
    "cat": "Intervention",
-   "summary": "Finance ministry data on 30 Dec showed no currency intervention between 27 Nov and 28 Dec, even as the dollar touched 162.91 yen. The yen then briefly firmed to 162.05 in thin year-end trade with no official comment, so intervention risk stays in focus while Tokyo markets are shut until 4 Jan.",
+   "summary": "The dollar was around 162.7 yen on 31 Dec. Finance ministry data showed no currency intervention between 27 Nov and 28 Dec, and no new official comment was reported, so intervention risk stays in focus while Tokyo markets are shut until 4 Jan.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://www.financialmarkets.com/article/japan-spent-nothing-to-defend-the-yen-in-a-month-near-162-then-it-jumped-in-the"
+   "src": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
   },
   {
-   "d": "2026-12-30",
-   "title": "Fed minutes: almost all officials see more hikes; dollar at 107",
+   "d": "2026-12-31",
+   "title": "Dollar ends 2026 near 107 as January Fed hike odds reach 88%",
    "cat": "Rates",
-   "summary": "The minutes released on 30 Dec showed almost all officials expect further hikes, with bigger steps possible in 2027 if inflation does not improve. The 10-year yield was about 5.07%, the dollar index rose to about 107.0 and the euro slid to $1.06, its weakest in 22 months.",
+   "summary": "The dollar index was around 107.1 on 31 Dec and the US 10-year yield rose above 5.1%. Jobless claims of 188k and minutes showing almost all Fed officials expect more hikes lifted January hike odds to about 88%; the euro traded near $1.058.",
    "impact": {
     "USD": 1,
     "NZD": -1,
     "XAU": -1
    },
-   "src": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+   "src": "https://www.fxstreet.com/news/british-pound-set-for-2026-loss-as-fed-hike-odds-jump-to-88-202612311530"
   },
   {
    "d": "2026-12-23",
