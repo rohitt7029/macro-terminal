@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "banks": {
   "USD": {
    "bank": "Federal Reserve",
@@ -111,7 +111,7 @@
    "t": "2027-01-05T13:00",
    "c": "CHF",
    "e": "CPI y/y (Dec)",
-   "f": "Nov 1.4%"
+   "f": "Nov 1.4% · consensus 1.3%"
   },
   {
    "t": "2027-01-05T18:30",
@@ -123,37 +123,37 @@
    "t": "2027-01-05T20:30",
    "c": "USD",
    "e": "ISM manufacturing PMI (Dec)",
-   "f": "Nov 55.4 · forecast ~55.0"
+   "f": "Nov 55.4 · consensus 55.2"
   },
   {
    "t": "2027-01-06T06:00",
    "c": "AUD",
    "e": "CPI y/y (Nov, monthly)",
-   "f": "Oct 4.9%"
+   "f": "Oct 4.9% · consensus 4.5%"
   },
   {
    "t": "2027-01-06T15:30",
    "c": "EUR",
    "e": "Euro-area flash HICP y/y (Dec) (approx. time)",
-   "f": "Nov 3.7% · early forecast 3.7%"
+   "f": "Nov 3.7% · consensus 3.6%"
   },
   {
    "t": "2027-01-07T20:30",
    "c": "USD",
    "e": "ISM services PMI (Dec)",
-   "f": "Nov 55.8 · forecast 55.3"
+   "f": "Nov 55.8 · consensus 55.2"
   },
   {
    "t": "2027-01-08T19:00",
    "c": "USD",
    "e": "Nonfarm payrolls / unemployment (Dec)",
-   "f": "Nov payrolls −6k, unemployment 4.0% · early forecasts +70k, 4.1%"
+   "f": "Nov payrolls −6k, unemployment 4.0% · consensus +75k, 4.0%"
   },
   {
    "t": "2027-01-08T19:00",
    "c": "CAD",
    "e": "Labour Force Survey (Dec)",
-   "f": "Nov unemployment 6.4%"
+   "f": "Nov unemployment 6.4% · consensus 6.6%"
   },
   {
    "t": "2027-01-13T19:00",
@@ -460,58 +460,49 @@
  ],
  "themes": [
   {
-   "d": "2026-12-31",
-   "title": "Gold rebounds on last day but ends 2026 down about 17%",
-   "cat": "Gold",
-   "summary": "Gold rose about 1.6% to near $3,590 on 31 Dec after touching its lowest since late November a day earlier. It still closed its worst year since 2013, weighed down by Fed hikes, high real yields and a strong dollar.",
-   "impact": {
-    "XAU": -1
-   },
-   "src": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US–Cuba: Americans told to shelter or leave, Havana on alert",
-   "cat": "Geopolitics",
-   "summary": "On 31 Dec the US embassy told Americans in Cuba to limit their movements, shelter in place or leave, and Reuters reported armed vehicles and soldiers posted in Havana. Washington has threatened overwhelming force if Cuba retaliates, while Cuba denies any negotiation.",
-   "impact": {
-    "USD": 1
-   },
-   "src": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "US lifts tariff on Canadian cars and core parts to 35%, not 50%",
-   "cat": "Tariffs",
-   "summary": "Trump signed a proclamation on 31 Dec raising the tariff on Canadian passenger vehicles from 25% to 35% and setting 35% on core auto parts, applied to the non-US content of USMCA-qualifying goods. It starts after a Federal Register notice, with no date given; Prime Minister Carney called it unjustified and said Canada may respond.",
-   "impact": {
-    "CAD": -1
-   },
-   "src": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
-  },
-  {
-   "d": "2026-12-31",
-   "title": "Brent jumps about 7% to $90 as US weighs new Iran strikes",
+   "d": "2027-01-02",
+   "title": "US and Israel launch major new strikes on Iran; missiles fired at Israel",
    "cat": "War / oil",
-   "summary": "Brent settled at $90.33 on 31 Dec, up about 7% on the day and roughly 48% in 2026. Houthi attacks on Saudi Arabia continued, including a warning to evacuate a Riyadh tower, and Trump told Axios he has not yet decided whether to resume large-scale strikes on Iran.",
+   "summary": "Trump and the Israeli military confirmed a new joint strike campaign on Iran in the early hours of 2 Jan, and Israel reported missiles launched from Iran in response. Markets were shut: Brent last settled at $90.33 on 31 Dec, up 7.1%, so the first price reaction comes when oil reopens late on 3 Jan. No new damage to Gulf energy sites had been reported in the early coverage.",
    "impact": {
     "CAD": 1,
     "USD": 1,
     "XAU": 1,
+    "CHF": 1,
     "JPY": -1,
     "EUR": -1
    },
-   "src": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   "src": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   },
   {
-   "d": "2026-12-31",
-   "title": "Yen ends the year near 163 with intervention risk in focus",
+   "d": "2027-01-01",
+   "title": "US–Cuba: more strikes prepared while both sides mention talks",
+   "cat": "Geopolitics",
+   "summary": "The Wall Street Journal reported on 1 Jan that the US is moving equipment for a possible second round of strikes, with no final decision taken. Cuba's deputy foreign minister said a serious and responsible dialogue is possible, while troops and vehicles were visible in Havana.",
+   "impact": {
+    "USD": 1
+   },
+   "src": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "US lifts tariff on Canadian cars and core parts to 35%, not 50%",
+   "cat": "Tariffs",
+   "summary": "The US tariff on Canadian passenger vehicles and parts rises from 25% to 35%, applied only to non-US content for USMCA-qualifying goods, and takes effect within a week of Federal Register publication. Prime Minister Carney called it unjustified and said Canada will act if it is implemented; no retaliation had been announced by 1 Jan.",
+   "impact": {
+    "CAD": -1
+   },
+   "src": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "Yen near 163, weakest since July, with intervention risk in focus",
    "cat": "Intervention",
-   "summary": "The dollar was around 162.7 yen on 31 Dec. Finance ministry data showed no currency intervention between 27 Nov and 28 Dec, and no new official comment was reported, so intervention risk stays in focus while Tokyo markets are shut until 4 Jan.",
+   "summary": "The dollar was around 162.9 yen on 1 Jan, the yen's weakest since July 2026. Finance ministry data showed no currency intervention between 27 Nov and 28 Dec, and thin trade while Tokyo markets are shut until 4 Jan could amplify any move.",
    "impact": {
     "JPY": 1
    },
-   "src": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
+   "src": "https://tradingeconomics.com/japan/currency"
   },
   {
    "d": "2026-12-31",
